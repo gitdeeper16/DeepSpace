@@ -1,0 +1,25 @@
+exp_001 — K-3.1 Relative Distance Perturbation
+Metric: Static Stability Margin (signed distance to support boundary, m)
+Model: 3-contact rover, equilateral support triangle, base_radius=0.25 m
+Perturbation: K-3.1, reference contact shifted 0.08 m at 45 deg
+
+Nominal baseline:
+  min  = 0.075000 m
+  max  = 0.100000 m
+  mean = 0.083651 m
+  std  = 0.007556 m
+  steps with negative margin = 0
+
+K-3.1 perturbed:
+  min  = 0.066119 m
+  max  = 0.117962 m
+  mean = 0.089102 m
+  std  = 0.016178 m
+  steps with negative margin = 0
+
+Comparison:
+  delta(min)  = -0.008881 m
+  delta(mean) = 0.005451 m
+  interpretation: margin decreased
+
+Files: nominal.csv, perturbed.csv, summary.txt, comparison.png

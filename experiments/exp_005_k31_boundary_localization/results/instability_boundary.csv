@@ -1,0 +1,73 @@
+direction_deg,coarse_threshold_m,refined_threshold_m,min_margin_at_threshold_m,note
+0,,,,no negative in exp_004 (not refined)
+5,,,,no negative in exp_004 (not refined)
+10,,,,no negative in exp_004 (not refined)
+15,,,,no negative in exp_004 (not refined)
+20,,,,no negative in exp_004 (not refined)
+25,,,,no negative in exp_004 (not refined)
+30,,,,no negative in exp_004 (not refined)
+35,,,,no negative in exp_004 (not refined)
+40,,,,no negative in exp_004 (not refined)
+45,,,,no negative in exp_004 (not refined)
+50,,,,no negative in exp_004 (not refined)
+55,,,,no negative in exp_004 (not refined)
+60,,,,no negative in exp_004 (not refined)
+65,,,,no negative in exp_004 (not refined)
+70,,,,no negative in exp_004 (not refined)
+75,,,,no negative in exp_004 (not refined)
+80,,,,no negative in exp_004 (not refined)
+85,,,,no negative in exp_004 (not refined)
+90,,,,no negative in exp_004 (not refined)
+95,,,,no negative in exp_004 (not refined)
+100,,,,no negative in exp_004 (not refined)
+105,,,,no negative in exp_004 (not refined)
+110,,,,no negative in exp_004 (not refined)
+115,,,,no negative in exp_004 (not refined)
+120,,,,no negative in exp_004 (not refined)
+125,,,,no negative in exp_004 (not refined)
+130,,,,no negative in exp_004 (not refined)
+135,,,,no negative in exp_004 (not refined)
+140,,,,no negative in exp_004 (not refined)
+145,,,,no negative in exp_004 (not refined)
+150,,,,no negative in exp_004 (not refined)
+155,,,,no negative in exp_004 (not refined)
+160,,,,no negative in exp_004 (not refined)
+165,,,,no negative in exp_004 (not refined)
+170,,,,no negative in exp_004 (not refined)
+175,,,,no negative in exp_004 (not refined)
+180,,,,no negative in exp_004 (not refined)
+185,0.1900,0.1890,-0.000021,refined
+190,0.1800,0.1760,-0.000319,refined
+195,0.1700,0.1650,-0.000253,refined
+200,0.1600,0.1560,-0.000006,refined
+205,0.1500,0.1500,-0.000242,refined
+210,0.1500,0.1450,-0.000217,refined
+215,0.1500,0.1420,-0.000533,refined
+220,0.1400,0.1390,-0.000201,refined
+225,0.1400,0.1380,-0.000360,refined
+230,0.1400,0.1380,-0.000493,refined
+235,0.1400,0.1390,-0.000598,refined
+240,0.1400,0.1400,-0.000025,refined
+245,0.1500,0.1440,-0.000604,refined
+250,0.1500,0.1480,-0.000368,refined
+255,0.1600,0.1540,-0.000461,refined
+260,0.1700,0.1610,-0.000066,refined
+265,0.1800,0.1710,-0.000208,refined
+270,0.1900,0.1840,-0.000507,refined
+275,0.1800,0.1710,-0.000208,refined
+280,0.1700,0.1610,-0.000066,refined
+285,0.1600,0.1540,-0.000461,refined
+290,0.1500,0.1480,-0.000368,refined
+295,0.1500,0.1440,-0.000604,refined
+300,0.1400,0.1400,-0.000025,refined
+305,0.1400,0.1390,-0.000598,refined
+310,0.1400,0.1380,-0.000493,refined
+315,0.1400,0.1380,-0.000360,refined
+320,0.1400,0.1390,-0.000201,refined
+325,0.1500,0.1420,-0.000533,refined
+330,0.1500,0.1450,-0.000217,refined
+335,0.1500,0.1500,-0.000242,refined
+340,0.1600,0.1560,-0.000006,refined
+345,0.1700,0.1650,-0.000253,refined
+350,0.1800,0.1760,-0.000319,refined
+355,0.1900,0.1890,-0.000021,refined

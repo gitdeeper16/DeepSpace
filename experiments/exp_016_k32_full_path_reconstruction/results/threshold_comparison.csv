@@ -1,0 +1,7 @@
+metric,value
+exp13_crossing_deg,36.926099
+geom_crossing_deg,36.926149
+crossing_difference_deg,4.943010e-05
+exp13_limiting_edges,V2-V0
+geom_limiting_edges,V1-V2;V2-V0
+limiting_edge_consistent,False

@@ -1,0 +1,27 @@
+exp_013 — K-3.2 stability response curve
+delta_theta range: 0..40 deg, step 0.5 (81 values)
+Baseline (0 deg): min=0.075000 m, mean=0.083651 m
+Steps per simulation: 200
+
+Checkpoints:
+  theta=30.0 deg: min=0.014705 m, mean=0.058924 m
+  theta=35.0 deg: min=0.004114 m, mean=0.050793 m
+  theta=36.0 deg: min=0.001981 m, mean=0.049098 m
+
+Local slope at selected angles (m per deg):
+  slope(5)  = -0.001934
+  slope(20) = -0.002047
+  slope(35) = -0.002126
+  slope(40) = -0.002152
+
+Zero crossings (min_margin sign change):
+  positive_to_zero near theta = 36.926 deg
+
+Regions of large |slope| change (>1.5x mean): 0 steps
+
+Interpretation guidance (no over-claiming):
+  - This curve shows the SHAPE of the response; it does not by itself
+    prove or disprove a sharp physical transition.
+  - The 0.1-deg threshold bracket from exp_012 is a resolution of
+    localization, not evidence of a discontinuity.
+  - Compare the shape to the triangle geometry evolution (exp_010/011).

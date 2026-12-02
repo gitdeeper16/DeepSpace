@@ -1,0 +1,15 @@
+{
+  "n_delta_r": 69,
+  "path_steps": 200,
+  "baseline_mean_margin": 0.08365071071892378,
+  "final_delta_r": 0.34,
+  "final_mean_margin": 0.112227,
+  "total_change": 0.02857628928107621,
+  "final_contributions_m": {
+    "V0-V1": 0.014147,
+    "V1-V2": 0.0,
+    "V2-V0": 0.01443
+  },
+  "switching_events_total": 1224,
+  "switching_events_first_delta_nonzero": 67
+}

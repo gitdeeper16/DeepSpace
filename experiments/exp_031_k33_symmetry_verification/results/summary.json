@@ -1,0 +1,18 @@
+{
+  "symmetry_axis_deg": 270.0,
+  "n_paired": 69,
+  "n_missing_AB": 7,
+  "residuals_deg": {
+    "min": 0.0,
+    "max": 5.684341886080802e-14,
+    "mean": 1.1533447305091482e-14,
+    "std": 2.2860012452600517e-14,
+    "within_1deg": 69,
+    "within_2deg": 69
+  },
+  "n_branches": {
+    "A": 3,
+    "B": 3,
+    "AB": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "audit_csv": "audit/results/tracking_audit.csv",
+  "n_mismatch_rows": 269,
+  "target_alphas": [
+    0.15,
+    0.2
+  ],
+  "build_rover_kw": {
+    "com_height": 0.3,
+    "base_radius": 0.25
+  },
+  "com_xy": [
+    -9.25185853854297e-18,
+    -4.625929269271486e-17
+  ],
+  "delta_r": 0.1,
+  "path_steps": 1600,
+  "path_amplitude": 0.05,
+  "verdict_counts_total": {
+    "TRACKING_FAILURE": 269,
+    "RAW_GREATER": 0,
+    "CONTRADICTION": 0
+  },
+  "per_alpha": {
+    "0.15": {
+      "n_rows": 124,
+      "verdict_counts": {
+        "TRACKING_FAILURE": 124,
+        "RAW_GREATER": 0,
+        "CONTRADICTION": 0
+      },
+      "raw_greater_examples": [],
+      "contradiction_examples": []
+    },
+    "0.20": {
+      "n_rows": 145,
+      "verdict_counts": {
+        "TRACKING_FAILURE": 145,
+        "RAW_GREATER": 0,
+        "CONTRADICTION": 0
+      },
+      "raw_greater_examples": [],
+      "contradiction_examples": []
+    }
+  },
+  "interpretation": {
+    "TRACKING_FAILURE": "raw minima count == recorded n_minima. The geometry produces exactly what the original run found. The loss is in the tracking step (branches_json), not in the geometry.",
+    "RAW_GREATER": "raw minima count > recorded n_minima. find_local_minima now finds MORE minima than the original run recorded. This may indicate the original run's find_local_minima output was post-filtered before being counted as n_minima, OR that the geometry differs. Needs scrutiny.",
+    "CONTRADICTION": "raw minima count < recorded n_minima. With identical code and identical inputs this should be impossible. Indicates either non-determinism in a dependency, or a difference in how n_minima was recorded. STOP and investigate."
+  },
+  "limitation": "This re-evaluation uses the SAME code (exp_043.apply_k33_direction, exp_043.find_local_minima) and the SAME deterministic base_rover. It does not modify any original file. It does not write to magnitude_dependence.csv. If verdict is TRACKING_FAILURE for most rows, then the geometry is intact and the original Exp_043 narrative holds; if verdict is RAW_GREATER for many rows, the original n_minima column may need re-examination."
+}

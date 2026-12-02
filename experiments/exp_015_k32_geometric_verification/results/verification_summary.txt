@@ -1,0 +1,30 @@
+exp_015 — K-3.2 geometric mechanism verification
+Points compared: 81 (0..40 deg, step 0.5)
+
+Constraint checks:
+  limiting edges observed: ['V2-V0']
+  V1-V2 edge length constant within 1e-12: True
+  V1-V2 length = 0.433013 m (should be constant)
+
+Reconstruction error (geom - exp_013):
+  n_points      = 81
+  max |error|   = 5.000031e-02 m
+  mean |error|  = 4.999803e-02 m
+  RMS  error    = 4.999803e-02 m
+  signed range  = [+4.999369e-02, +5.000031e-02] m
+
+Zero-crossing comparison:
+  exp_013 crossing:       36.9261 deg
+  geometric crossing: N/A
+
+Interpretation guidance:
+  - If |error| is at float precision (order 1e-12 or below), the geometric
+    reconstruction EXACTLY reproduces exp_013, confirming that the minimum
+    stability margin is the signed distance to the limiting edge V2-V0.
+  - If |error| is small but not zero, the residual should be explained by
+    the simulated trajectory (which sweeps COM projection in a small circle),
+    not by a difference in geometry.
+  - Note: the simulated min_margin in exp_013 is the min over the 200-step
+    COM-projection path, whereas the geometric reconstruction uses the
+    CENTROID projection. If the trajectory amplitude is small, the two
+    should match to high precision.

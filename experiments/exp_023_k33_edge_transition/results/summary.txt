@@ -1,0 +1,47 @@
+exp_023 — K-3.3 limiting-edge transition analysis (extended)
+delta_r range: 0.00 .. 0.50 m, step 0.01 (51 values)
+Path: circular, amplitude 0.05 m, 200 points
+
+Valid delta_r values: 35/51
+Distinct global-min edges: ['V1-V2']
+
+No limiting-edge transition observed within valid range.
+No negative global min_margin within valid range.
+First geometric invalidity: delta_r = 0.350 m
+
+Per-delta_r attribution (valid only):
+  delta_r=0.000  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.010  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.020  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.030  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.040  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.050  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.060  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.070  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.080  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.090  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.100  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.110  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.120  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.130  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.140  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.150  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.160  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.170  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.180  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.190  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.200  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.210  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.220  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.230  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.240  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.250  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.260  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.270  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.280  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.290  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.300  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.310  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.320  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.330  edge=V1-V2  min=+0.075000  phi=270.00
+  delta_r=0.340  edge=V1-V2  min=+0.075000  phi=270.00

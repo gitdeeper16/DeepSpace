@@ -1,0 +1,33 @@
+{
+  "n_alphas": 8,
+  "alpha_range": [
+    0.0577,
+    0.05777
+  ],
+  "expected_crossover": 0.057735,
+  "measured_crossover": 0.05773515228083419,
+  "crossover_diff": 1.522808341855586e-07,
+  "delta_M_signs": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "+",
+    "+",
+    "+",
+    "+"
+  ],
+  "all_consistent": true,
+  "global_edges_observed": [
+    "V0-V1",
+    "V1-V2"
+  ],
+  "M_A_range": [
+    0.07500000000000004,
+    0.07500000000000004
+  ],
+  "M_B_range": [
+    0.07498809109536173,
+    0.0750120135115434
+  ]
+}

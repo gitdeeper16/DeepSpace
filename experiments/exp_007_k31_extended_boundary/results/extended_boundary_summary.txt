@@ -1,0 +1,28 @@
+exp_007 — K-3.1 extended instability boundary mapping
+Directions scanned (no threshold <= 0.260 in exp_006): 81
+Search range: 0.260 .. 1.000 m (bisection, resolution 0.001)
+Steps per simulation: 50
+
+Outcome distribution:
+  THRESHOLD_FOUND        = 100
+  NO_THRESHOLD_WITHIN_RANGE = 0
+  GEOMETRIC_INVALIDITY   = 81
+  UNKNOWN                = 0
+
+Extended thresholds found:
+  min = 0.1380 m @ dir = 222
+  max = 0.2490 m @ dir = 8
+  mean = 0.1620 m
+  std  = 0.0276 m
+
+Directions where GEOMETRIC_INVALIDITY reached before threshold: 81
+  dir=10
+  dir=12
+  dir=14
+  dir=16
+  dir=18
+  dir=20
+  dir=22
+  dir=24
+  dir=26
+  dir=28

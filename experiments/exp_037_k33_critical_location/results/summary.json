@@ -1,0 +1,34 @@
+{
+  "delta_r_base": 0.1,
+  "path_steps": 1600,
+  "n_alphas": 11,
+  "delta_alpha_range": [
+    0.057,
+    0.058
+  ],
+  "global_min_range": [
+    0.074909504,
+    0.075
+  ],
+  "global_min_phi_range": [
+    150.075,
+    270.0
+  ],
+  "global_min_edges": [
+    "V0-V1",
+    "V1-V2"
+  ],
+  "max_phi_jump": 119.92500000000001,
+  "phi_jumps": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -119.92500000000001,
+    0.0,
+    0.0
+  ]
+}

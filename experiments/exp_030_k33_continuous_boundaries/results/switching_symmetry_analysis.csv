@@ -1,0 +1,4 @@
+pair,n_active_boundaries,phi_min,phi_max,phi_mean,phi_std
+V0-V1|V1-V2,69,181.64,210.00,193.84,8.16
+V1-V2|V2-V0,69,330.00,358.36,346.16,8.16
+V0-V1|V2-V0,62,90.00,90.00,90.00,0.00

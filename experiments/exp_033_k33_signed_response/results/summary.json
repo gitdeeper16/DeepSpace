@@ -1,0 +1,39 @@
+{
+  "delta_r_base": 0.1,
+  "axis_deg": 270.0,
+  "delta_alpha_range": [
+    -0.1,
+    0.1
+  ],
+  "n_valid": 41,
+  "n_invalid": 0,
+  "min_margin_range": [
+    0.060861,
+    0.075
+  ],
+  "mean_margin_range": [
+    0.089142,
+    0.096723
+  ],
+  "residual_range": [
+    0.0,
+    44.1374
+  ],
+  "branch_A_range": [
+    1,
+    1
+  ],
+  "branch_B_range": [
+    1,
+    1
+  ],
+  "branch_AB_range": [
+    1,
+    1
+  ],
+  "symmetry_around_alpha_0": {
+    "min_margin_asym_max": 0.0,
+    "mean_margin_asym_max": 0.0,
+    "residual_asym_max": 0.0
+  }
+}

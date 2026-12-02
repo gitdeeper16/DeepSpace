@@ -1,0 +1,197 @@
+{
+  "csv_in": "../results/magnitude_dependence.csv",
+  "n_rows_total": 901,
+  "n_rows_with_theta": 900,
+  "target_alphas": [
+    0.15,
+    0.2
+  ],
+  "branch_tol_deg": 15.0,
+  "per_alpha_counts": {
+    "0.02": {
+      "n_theta": 180,
+      "n_mismatch": 0,
+      "n_untracked_total": 0,
+      "max_shift": 0.22500000000002274
+    },
+    "0.05": {
+      "n_theta": 180,
+      "n_mismatch": 0,
+      "n_untracked_total": 0,
+      "max_shift": 0.22500000000002274
+    },
+    "0.1": {
+      "n_theta": 180,
+      "n_mismatch": 0,
+      "n_untracked_total": 0,
+      "max_shift": 0.6750000000000007
+    },
+    "0.15": {
+      "n_theta": 180,
+      "n_mismatch": 124,
+      "n_untracked_total": 124,
+      "max_shift": 111.6
+    },
+    "0.2": {
+      "n_theta": 180,
+      "n_mismatch": 145,
+      "n_untracked_total": 164,
+      "max_shift": 131.175
+    }
+  },
+  "confirmed_shift_gt_tol_count": 2,
+  "confirmed_shift_le_tol_count": 630,
+  "unresolved_count": 268,
+  "missing_in_branches_count": 269,
+  "confirmed_shift_gt_tol_examples": [
+    [
+      0.15,
+      238.0,
+      3,
+      2,
+      111.6
+    ],
+    [
+      0.2,
+      0.0,
+      2,
+      2,
+      131.175
+    ]
+  ],
+  "unresolved_examples": [
+    [
+      0.15,
+      56.0,
+      3,
+      2,
+      0.44999999999998863
+    ],
+    [
+      0.15,
+      58.0,
+      3,
+      2,
+      0.45000000000001705
+    ],
+    [
+      0.15,
+      60.0,
+      3,
+      2,
+      0.44999999999998863
+    ],
+    [
+      0.15,
+      62.0,
+      3,
+      2,
+      0.45000000000001705
+    ],
+    [
+      0.15,
+      64.0,
+      3,
+      2,
+      0.44999999999998863
+    ],
+    [
+      0.15,
+      66.0,
+      3,
+      2,
+      0.44999999999998863
+    ],
+    [
+      0.15,
+      68.0,
+      3,
+      2,
+      0.45000000000001705
+    ],
+    [
+      0.15,
+      70.0,
+      3,
+      2,
+      0.44999999999998863
+    ],
+    [
+      0.15,
+      72.0,
+      3,
+      2,
+      0.45000000000001705
+    ],
+    [
+      0.15,
+      74.0,
+      3,
+      2,
+      0.44999999999998863
+    ]
+  ],
+  "missing_in_branches_examples": [
+    [
+      0.15,
+      56.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      58.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      60.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      62.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      64.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      66.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      68.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      70.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      72.0,
+      3,
+      2
+    ],
+    [
+      0.15,
+      74.0,
+      3,
+      2
+    ]
+  ],
+  "limitation": "The CSV stores only successfully tracked minima in branches_json. It does not preserve the full output of find_local_minima per direction. Therefore genuine disappearance vs tracking failure cannot be fully distinguished from the CSV alone. If a minimum is missing from branches_json AND n_minima > branches_tracked, the row is classified as 'unresolved' unless the tracked shifts already exceed BRANCH_TOL_DEG."
+}

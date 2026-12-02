@@ -1,0 +1,31 @@
+exp_026 — K-3.3 mean-margin growth characterization
+Source: exp_025 response_characterization.csv (69 valid points)
+delta_r range: 0.0000 .. 0.3400 m
+
+Range and growth:
+  mean_margin start = 0.083651 m
+  mean_margin end   = 0.112227 m
+  total increase    = +0.028576 m (+34.16%)
+  monotone increasing: True
+  any decrease:        False
+
+Local slope (mm per 1 mm delta_r):
+  slope at start = 164.400000 (mm/m)
+  slope at end   = 40.400000 (mm/m)
+  slope mean     = 84.313043 (mm/m)
+  slope std      = 35.595668 (mm/m)
+
+Fit quality (SSE, lower is better):
+  linear    SSE = 1.573906e-04
+  quadratic SSE = 4.141280e-06
+  cubic     SSE = 9.174013e-08
+
+Dominant behavior (based on lowest SSE):
+  best fit: cubic
+
+Near-boundary behavior (last 5 points):
+  delta_r=0.3200  mean=+0.111396  slope=+42.800000 mm/m
+  delta_r=0.3250  mean=+0.111609  slope=+42.300000 mm/m
+  delta_r=0.3300  mean=+0.111819  slope=+41.600000 mm/m
+  delta_r=0.3350  mean=+0.112025  slope=+40.800000 mm/m
+  delta_r=0.3400  mean=+0.112227  slope=+40.400000 mm/m

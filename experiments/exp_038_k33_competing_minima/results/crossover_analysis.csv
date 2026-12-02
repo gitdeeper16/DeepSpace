@@ -1,0 +1,7 @@
+metric,value
+crossover_found,True
+crossover_alpha_m,0.057735
+delta_M_at_start,-2.513551e-04
+delta_M_at_end,+9.049608e-05
+alpha_start,0.05700
+alpha_end,0.05800

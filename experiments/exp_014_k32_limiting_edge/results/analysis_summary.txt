@@ -1,0 +1,25 @@
+exp_014 — K-3.2 limiting edge analysis
+Angles: 0..40 deg, step 0.5 (81 values)
+Geometry identical to exp_013.
+
+Unique limiting edges observed:
+  V2-V0
+
+Limiting-edge transitions: 0
+
+Edge margin at selected angles (mm):
+  theta   V0-V1     V1-V2     V2-V0    limiting  min
+    0.0  +125.000  +125.000  +125.000     V2-V0  +125.000
+   20.0  +160.697  +125.000   +85.505     V2-V0   +85.505
+   36.0  +185.786  +125.000   +51.978     V2-V0   +51.978
+   40.0  +191.511  +125.000   +43.412     V2-V0   +43.412
+
+Interpretation guidance (no over-claiming):
+  - If the limiting edge is CONSTANT across 0..40 deg, the response
+    is governed by a single edge, and the minimum is a smooth
+    function of that edge's distance to the COM projection.
+  - If the limiting edge CHANGES, the minimum is a lower envelope
+    of multiple edge-distance curves, and its shape is determined by
+    the switch points.
+  - The edge_orientation_deg column records the world-frame direction
+    of the limiting edge, for tracing any rotation of the controlling edge.

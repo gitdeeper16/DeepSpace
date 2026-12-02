@@ -1,0 +1,216 @@
+"""
+exp_006 — K-3.1 angular structure of the instability boundary
+direction: 0..360 deg (step 2, 181 values; 360 == 0)
+delta_d  : ascending search from 0.000 to 0.250 m (step 0.001)
+Threshold: first delta_d with min_margin <= 0
+Outputs:
+  results/angular_boundary.csv
+  results/boundary_extrema.csv
+  results/angular_boundary_summary.txt
+  results/angular_boundary_plot.png
+  results/boundary_periodicity_analysis.png
+"""
+import csv
+from pathlib import Path
+
+import numpy as np
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+import sim
+
+
+def find_threshold(base_rover, direction_deg, delta_max=0.250,
+                   delta_step=0.001, steps=200):
+    """Ascending search: first delta_d with min_margin <= 0."""
+    d_grid = np.round(np.arange(0.0, delta_max + 1e-9, delta_step), 3)
+    for d in d_grid:
+        rover_p = sim.apply_k31_perturbation(
+            base_rover, delta_d=float(d), direction_deg=float(direction_deg))
+        margins = sim.run_simulation(rover_p, steps=steps)
+        m = float(np.min(margins))
+        if m <= 0.0:
+            return float(d), m
+    return None, None
+
+
+def local_extrema(values, indices, mode="min"):
+    """Return indices of local minima or maxima (interior only)."""
+    out = []
+    n = len(values)
+    for k in range(1, n - 1):
+        if mode == "min" and values[k] < values[k-1] and values[k] < values[k+1]:
+            out.append(indices[k])
+        elif mode == "max" and values[k] > values[k-1] and values[k] > values[k+1]:
+            out.append(indices[k])
+    return out
+
+
+def main():
+    results_dir = Path("results")
+    results_dir.mkdir(parents=True, exist_ok=True)
+
+    directions = np.arange(0, 360 + 2, 2, dtype=int)  # 0,2,...,360
+    n = len(directions)
+    base_rover = sim.build_rover(com_height=0.30, base_radius=0.25)
+
+    # --- Scan ---
+    print(f"exp_006: scanning {n} directions, delta up to 0.250 m...", flush=True)
+    thresholds = []
+    min_at_thr = []
+    threshold_found = []
+
+    csv_path = results_dir / "angular_boundary.csv"
+    f = open(csv_path, "w", newline="")
+    w = csv.writer(f)
+    w.writerow(["direction_deg", "threshold_delta_d_m",
+                "min_margin_at_threshold_m", "threshold_found_within_0.250m"])
+
+    for k, a in enumerate(directions):
+        thr, m = find_threshold(base_rover, int(a))
+        thresholds.append(thr if thr is not None else np.nan)
+        min_at_thr.append(m if m is not None else np.nan)
+        threshold_found.append(thr is not None)
+        w.writerow([int(a),
+                    f"{thr:.4f}" if thr is not None else "",
+                    f"{m:.6f}" if m is not None else "",
+                    "yes" if thr is not None else "no"])
+        if (k + 1) % 20 == 0 or (k + 1) == n:
+            f.flush()
+            print(f"  progress: {k+1}/{n}", flush=True)
+    f.close()
+
+    thr_arr = np.array(thresholds, dtype=float)
+    dirs = np.array(directions, dtype=int)
+    finite_mask = ~np.isnan(thr_arr)
+
+    # --- Exclude 360 for statistics (duplicate of 0) ---
+    core_mask = finite_mask & (dirs < 360)
+    core_dirs = dirs[core_mask]
+    core_thr = thr_arr[core_mask]
+
+    # --- Extrema ---
+    print("Extracting extrema...", flush=True)
+    idx_min = local_extrema(core_thr, core_dirs, mode="min")
+    idx_max = local_extrema(core_thr, core_dirs, mode="max")
+
+    with open(results_dir / "boundary_extrema.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["type", "direction_deg", "threshold_delta_d_m"])
+        for a in idx_min:
+            j = np.where(core_dirs == a)[0][0]
+            w.writerow(["local_min", int(a), f"{core_thr[j]:.4f}"])
+        for a in idx_max:
+            j = np.where(core_dirs == a)[0][0]
+            w.writerow(["local_max", int(a), f"{core_thr[j]:.4f}"])
+
+    # --- Summary ---
+    lines = []
+    lines.append("exp_006 — K-3.1 angular structure of the instability boundary")
+    lines.append(f"Directions scanned: {n} (0..360 deg, step 2)")
+    lines.append(f"Threshold search range: 0.000 .. 0.250 m (step 0.001)")
+    lines.append(f"Directions with threshold found: {int(finite_mask.sum())}/{n}")
+    lines.append("")
+    if len(core_thr) > 0:
+        lines.append(f"Core (0..358 deg) threshold statistics:")
+        lines.append(f"  min  = {np.min(core_thr):.4f} m @ dir = {core_dirs[np.argmin(core_thr)]}")
+        lines.append(f"  max  = {np.max(core_thr):.4f} m @ dir = {core_dirs[np.argmax(core_thr)]}")
+        lines.append(f"  mean = {np.mean(core_thr):.4f} m")
+        lines.append(f"  std  = {np.std(core_thr):.4f} m")
+        lines.append(f"  range = {np.max(core_thr)-np.min(core_thr):.4f} m")
+        lines.append("")
+        lines.append(f"Local minima ({len(idx_min)}):")
+        for a in idx_min:
+            j = np.where(core_dirs == a)[0][0]
+            lines.append(f"  dir={a:3d} deg  threshold={core_thr[j]:.4f} m")
+        lines.append(f"Local maxima ({len(idx_max)}):")
+        for a in idx_max:
+            j = np.where(core_dirs == a)[0][0]
+            lines.append(f"  dir={a:3d} deg  threshold={core_thr[j]:.4f} m")
+        lines.append("")
+        # Periodicity check: 120 deg periodicity (3-sided support triangle)
+        lines.append("Periodicity analysis:")
+        period = 120
+        residuals = []
+        for k in range(len(core_dirs)):
+            j = np.where(core_dirs == (core_dirs[k] + period) % 360)[0]
+            if len(j) > 0:
+                residuals.append(core_thr[k] - core_thr[j[0]])
+        if residuals:
+            res = np.array(residuals)
+            lines.append(f"  120-deg period residual: mean={res.mean():+.4f} m, "
+                         f"std={res.std():.4f} m, |max|={np.max(np.abs(res)):.4f} m")
+            lines.append(f"  if |residual| is small -> periodic; if large -> non-periodic")
+    lines.append("")
+    (results_dir / "angular_boundary_summary.txt").write_text("\n".join(lines))
+
+    # --- Plot: angular boundary ---
+    print("Plotting angular boundary...", flush=True)
+    fig, ax = plt.subplots(figsize=(11, 5))
+    ax.plot(core_dirs, core_thr, marker=".", color="navy", linewidth=1.2,
+            label="threshold delta_d (refined)")
+    if idx_min:
+        xs = [a for a in idx_min]
+        ys = [core_thr[np.where(core_dirs == a)[0][0]] for a in xs]
+        ax.scatter(xs, ys, color="green", zorder=5, s=60,
+                   label=f"local minima ({len(xs)})")
+    if idx_max:
+        xs = [a for a in idx_max]
+        ys = [core_thr[np.where(core_dirs == a)[0][0]] for a in xs]
+        ax.scatter(xs, ys, color="darkorange", zorder=5, s=60,
+                   label=f"local maxima ({len(xs)})")
+    ax.set_xlabel("direction (deg)")
+    ax.set_ylabel("threshold delta_d (m)")
+    ax.set_title("exp_006 — K-3.1 angular structure of instability boundary")
+    ax.set_xticks(np.arange(0, 361, 30))
+    ax.grid(True, alpha=0.3)
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(results_dir / "angular_boundary_plot.png", dpi=120)
+    plt.close(fig)
+
+    # --- Plot: periodicity analysis (120 deg shift overlay) ---
+    print("Plotting periodicity analysis...", flush=True)
+    if len(core_thr) > 0:
+        fig, ax = plt.subplots(figsize=(11, 5))
+        ax.plot(core_dirs, core_thr, marker=".", color="navy",
+                label="original")
+        # Shift by 120
+        shifted_dirs = (core_dirs + 120) % 360
+        order = np.argsort(shifted_dirs)
+        ax.plot(shifted_dirs[order], core_thr[order], marker="x",
+                color="crimson", linestyle="--", alpha=0.6,
+                label="shifted by 120 deg")
+        # Shift by 240
+        shifted_dirs = (core_dirs + 240) % 360
+        order = np.argsort(shifted_dirs)
+        ax.plot(shifted_dirs[order], core_thr[order], marker="^",
+                color="darkgreen", linestyle=":", alpha=0.6,
+                label="shifted by 240 deg")
+        ax.set_xlabel("direction (deg)")
+        ax.set_ylabel("threshold delta_d (m)")
+        ax.set_title("exp_006 — 120-deg periodicity test")
+        ax.set_xticks(np.arange(0, 361, 30))
+        ax.grid(True, alpha=0.3)
+        ax.legend()
+        fig.tight_layout()
+        fig.savefig(results_dir / "boundary_periodicity_analysis.png", dpi=120)
+        plt.close(fig)
+
+    # --- Console ---
+    print("exp_006 completed.")
+    print(f"  directions with threshold: {int(finite_mask.sum())}/{n}")
+    if len(core_thr) > 0:
+        print(f"  core threshold range: {np.min(core_thr):.4f} .. "
+              f"{np.max(core_thr):.4f} m")
+        print(f"  min @ dir={core_dirs[np.argmin(core_thr)]}, "
+              f"max @ dir={core_dirs[np.argmax(core_thr)]}")
+        print(f"  local minima: {len(idx_min)}, local maxima: {len(idx_max)}")
+        if residuals:
+            print(f"  120-deg residual |max| = {np.max(np.abs(res)):.4f} m")
+    print(f"  outputs in: {results_dir.resolve()}")
+
+
+if __name__ == "__main__":
+    main()

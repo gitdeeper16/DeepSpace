@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "partial_re_eval_csv": "results/partial_re_eval.csv",
+    "original_csv": "../results/magnitude_dependence.csv"
+  },
+  "constants": {
+    "match_tol_deg": 0.01,
+    "branch_tol_deg": 15.0,
+    "angular_step_deg": 2.0
+  },
+  "n_mismatch_rows_processed": 269,
+  "n_mismatch_rows_skipped": 0,
+  "n_missing_minima_total": 288,
+  "classification_totals": {
+    "NEAR_ANCESTOR": 0,
+    "FAR_FROM_ANCESTOR": 288,
+    "NO_PREVIOUS_TRACKED_BRANCH": 0
+  },
+  "per_alpha": {
+    "0.15": {
+      "NEAR_ANCESTOR": 0,
+      "FAR_FROM_ANCESTOR": 124,
+      "NO_PREVIOUS_TRACKED_BRANCH": 0
+    },
+    "0.20": {
+      "NEAR_ANCESTOR": 0,
+      "FAR_FROM_ANCESTOR": 164,
+      "NO_PREVIOUS_TRACKED_BRANCH": 0
+    }
+  },
+  "parse_error_count": 0,
+  "parse_errors": [],
+  "notes": [
+    "FAR_FROM_ANCESTOR does NOT prove geometric emergence.",
+    "It only says: no tracked branch from the previous theta lies within BRANCH_TOL_DEG of this missing minimum, under the current tracking criterion.",
+    "NEAR_ANCESTOR suggests the missing minimum had a tracked ancestor within tolerance but was still not linked \u2014 a candidate indicator of a track_branch limitation.",
+    "NO_PREVIOUS_TRACKED_BRANCH: no comparison is possible; the previous theta row had zero tracked branches.",
+    "This script is pure post-processing: no find_local_minima call, no margin recomputation, no modification of any original Exp_043 file."
+  ]
+}

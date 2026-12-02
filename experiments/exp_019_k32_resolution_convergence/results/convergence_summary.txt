@@ -1,0 +1,53 @@
+exp_019 — K-3.2 transition resolution convergence
+Angles: 81 (0..40 deg, step 0.5)
+Path: circular, amplitude = 0.05 m
+Resolutions compared: [200, 400, 800, 1600]
+Total evaluations: 243000
+
+Total transitions and tie error by resolution:
+  resolution =  200: transitions =  208, angles with >=1 = 81/81, tie_error mean = 5.737e-04 m
+  resolution =  400: transitions =  208, angles with >=1 = 81/81, tie_error mean = 2.971e-04 m
+  resolution =  800: transitions =  208, angles with >=1 = 81/81, tie_error mean = 1.468e-04 m
+  resolution = 1600: transitions =  208, angles with >=1 = 81/81, tie_error mean = 7.264e-05 m
+
+Pattern counts by resolution:
+  resolution = 200:
+    V1-V2 -> V2-V0: 81
+    V2-V0 -> V0-V1: 46
+    V0-V1 -> V1-V2: 46
+    V2-V0 -> V1-V2: 35
+  resolution = 400:
+    V1-V2 -> V2-V0: 81
+    V2-V0 -> V0-V1: 46
+    V0-V1 -> V1-V2: 46
+    V2-V0 -> V1-V2: 35
+  resolution = 800:
+    V1-V2 -> V2-V0: 81
+    V2-V0 -> V0-V1: 46
+    V0-V1 -> V1-V2: 46
+    V2-V0 -> V1-V2: 35
+  resolution = 1600:
+    V1-V2 -> V2-V0: 81
+    V2-V0 -> V0-V1: 46
+    V0-V1 -> V1-V2: 46
+    V2-V0 -> V1-V2: 35
+
+Edge occupancy by resolution (percent):
+  resolution =  200: V0-V1 =  11.22%  V1-V2 =  30.00%  V2-V0 =  58.78%
+  resolution =  400: V0-V1 =  11.20%  V1-V2 =  29.99%  V2-V0 =  58.81%
+  resolution =  800: V0-V1 =  11.21%  V1-V2 =  30.00%  V2-V0 =  58.79%
+  resolution = 1600: V0-V1 =  11.21%  V1-V2 =  30.00%  V2-V0 =  58.79%
+
+Spacing between transitions (degrees along the path):
+  resolution =  200: min =   7.20  mean =  94.63  max = 120.60
+  resolution =  400: min =   7.20  mean =  94.58  max = 120.60
+  resolution =  800: min =   7.65  mean =  94.61  max = 120.15
+  resolution = 1600: min =   7.65  mean =  94.62  max = 120.15
+
+Convergence criteria:
+  - Transitions count converges: check if the sequence stabilizes.
+  - Pattern counts converge: check if all 4 patterns persist.
+  - Occupancy converges: check if V0-V1/V1-V2/V2-V0 ratios stabilize.
+  - Locations converge: check if path_angle_deg of transitions is stable.
+  - Tie error scales with resolution: should reduce as resolution grows,
+    confirming transitions are geometric ties, not sampling artifacts.

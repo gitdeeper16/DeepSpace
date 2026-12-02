@@ -1,0 +1,36 @@
+exp_017 — K-3.2 limiting-edge distribution analysis
+Angles: 81 (0..40 deg, step 0.5)
+Path: circular, amplitude = 0.05 m, steps = 200
+Total evaluations: 16200
+
+Global limiting-edge occupancy (across all path points and angles):
+  V0-V1:    1817  ( 11.22%)
+  V1-V2:    4860  ( 30.00%)
+  V2-V0:    9523  ( 58.78%)
+
+V1-V2 vs V2-V0 occupancy at selected angles:
+    0 deg: V1-V2 =  33.50%  V2-V0 =  33.50%
+   20 deg: V1-V2 =  33.00%  V2-V0 =  59.00%
+   36 deg: V1-V2 =  21.50%  V2-V0 =  78.50%
+   40 deg: V1-V2 =  16.50%  V2-V0 =  83.50%
+
+Transitions along the path:
+  total transitions: 208
+  angles with at least one transition: 81/81
+  transition angle clusters: [(0.0, 40.0)]
+
+Edge-margin separation (second_min - min) over the path:
+  overall min  = 2.775558e-17 m
+  overall mean = 5.621297e-02 m
+
+Interpretation guidance:
+  - If V2-V0 dominates >95% globally, the response is effectively
+    single-edge governed, with V1-V2 appearing only near specific
+    path points or specific angles.
+  - If V1-V2 occupancy grows near the threshold (36 deg), it indicates
+    the limiting edge is transitioning, and the response curve is
+    becoming a lower envelope of two edges.
+  - Very small separation (min_separation << 1 mm) means the two edges
+    are close to tied, making the limiting edge sensitive to small
+    perturbations; treat those points as near-tie cases, not as
+    proof of a real transition.

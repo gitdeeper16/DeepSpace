@@ -1,0 +1,23 @@
+{
+  "delta_r_base": 0.1,
+  "delta_alpha_range": [
+    0.045,
+    0.07
+  ],
+  "n_points": 26,
+  "baseline_min_margin": 0.075,
+  "baseline_mean_margin": 0.095209,
+  "first_decrease": {
+    "delta_alpha": 0.058,
+    "min_margin": 0.074912,
+    "mean_margin": 0.094204,
+    "dominant_edge": "V0-V1"
+  },
+  "limiting_edges_observed": [
+    "V0-V1",
+    "V1-V2"
+  ],
+  "limiting_edge_changed": true,
+  "min_margin_at_max_alpha": 0.070833,
+  "mean_margin_at_max_alpha": 0.093045
+}

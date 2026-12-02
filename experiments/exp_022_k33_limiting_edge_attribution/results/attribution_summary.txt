@@ -1,0 +1,37 @@
+exp_022 — K-3.3 limiting-edge attribution under radial perturbation
+delta_r range: 0.00 .. 0.20 m, step 0.01 (21 values)
+Path: circular, amplitude 0.05 m, 200 points
+
+Global min_margin attribution:
+  delta_r=0.000  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.010  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.020  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.030  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.040  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.050  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.060  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.070  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.080  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.090  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.100  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.110  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.120  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.130  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.140  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.150  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.160  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.170  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.180  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.190  edge=V1-V2  min=+0.075000  phi=270.00 deg
+  delta_r=0.200  edge=V1-V2  min=+0.075000  phi=270.00 deg
+
+Distinct global-min edges across valid delta_r: ['V1-V2']
+Global min edge is CONSTANT across the valid range: True
+No geometric invalidity within [0, 0.20] m
+
+Interpretation guidance:
+  - If the global-min edge stays V1-V2 at every delta_r, the
+    invariance of min_margin observed in exp_021 is explained by
+    the fixed edge V1-V2 controlling the global minimum.
+  - If the global-min edge switches at some delta_r, record the
+    switch point and the change in min_margin at that point.

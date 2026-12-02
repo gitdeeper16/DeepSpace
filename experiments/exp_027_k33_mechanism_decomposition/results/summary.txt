@@ -1,0 +1,25 @@
+exp_027 — K-3.3 radial response mechanism decomposition
+delta_r range: 0.0000 .. 0.34307 m, step 0.005
+
+First valid (delta_r=0.0000) vs last valid (delta_r=0.3400):
+  mean_margin:   0.083651 -> 0.112227  (delta = +0.028577 m)
+  mean_V0V1:     0.125000 -> 0.170988  (delta = +0.045988 m)
+  mean_V1V2:     0.125000 -> 0.125000  (delta = +0.000000 m)
+  mean_V2V0:     0.125000 -> 0.170988  (delta = +0.045988 m)
+
+  Relative contribution (|delta mean| share):
+    V0-V1: 50.00%
+    V1-V2: 0.00%
+    V2-V0: 50.00%
+
+Argmin-edge occupancy (counts over 200 path points):
+  first valid: V0-V1=66, V1-V2=67, V2-V0=67
+  last valid:  V0-V1=50, V1-V2=99, V2-V0=51
+
+Interpretation guidance:
+  - If mean_V1V2 delta is ~0 and mean_V0V1 + mean_V2V0 rise, the
+    mean-margin increase is due to the two moving edges, while the
+    fixed edge (V1-V2) remains the limit at the worst point.
+  - The argmin occupancy counts should show whether V1-V2 is the
+    dominant limit at the worst point, or whether V0-V1/V2-V0 also
+    take the argmin at some path points.

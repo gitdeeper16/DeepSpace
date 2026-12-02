@@ -1,0 +1,23 @@
+{
+  "delta_r_base": 0.1,
+  "n_alphas": 7,
+  "global_min_margin_range": [
+    0.073886,
+    0.075
+  ],
+  "global_min_phi_range": [
+    149.4,
+    270.0
+  ],
+  "global_min_edges": [
+    "V0-V1",
+    "V1-V2"
+  ],
+  "gap_range": [
+    0.07520105,
+    0.07656582
+  ],
+  "phi_shift_max": 120.6,
+  "phi_shift_mean": 68.91428571428571,
+  "first_decrease_at": 0.058
+}

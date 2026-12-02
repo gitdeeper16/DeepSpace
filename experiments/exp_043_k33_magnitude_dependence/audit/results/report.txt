@@ -1,0 +1,38 @@
+Exp_043 Post-Run Tracking Audit — Report
+
+Input: ../results/magnitude_dependence.csv
+Rows total: 901, rows with valid theta: 900
+Target alphas: [0.15, 0.2]
+Branch tolerance: 15.0 deg
+
+Per-alpha counts:
+  alpha=0.02: n_theta=180, n_mismatch=0, n_untracked_total=0, max_shift=0.225 deg
+  alpha=0.05: n_theta=180, n_mismatch=0, n_untracked_total=0, max_shift=0.225 deg
+  alpha=0.10: n_theta=180, n_mismatch=0, n_untracked_total=0, max_shift=0.675 deg
+  alpha=0.15: n_theta=180, n_mismatch=124, n_untracked_total=124, max_shift=111.600 deg
+  alpha=0.20: n_theta=180, n_mismatch=145, n_untracked_total=164, max_shift=131.175 deg
+
+Confirmed tracking failures (shift > 15.0 deg): 2
+  alpha=0.15, theta=238.00, n_min=3, n_tracked=2, shift=111.60 deg
+  alpha=0.20, theta=0.00, n_min=2, n_tracked=2, shift=131.18 deg
+
+Unresolved (n_minima > n_tracked, shift <= 15.0 deg): 268
+  alpha=0.15, theta=56.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=58.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=60.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=62.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=64.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=66.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=68.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=70.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=72.00, n_min=3, n_tracked=2
+  alpha=0.15, theta=74.00, n_min=3, n_tracked=2
+
+LIMITATION:
+The CSV stores only successfully tracked minima in branches_json. It does not preserve the full output of find_local_minima per direction. Therefore genuine disappearance vs tracking failure cannot be fully distinguished from the CSV alone. If a minimum is missing from branches_json AND n_minima > branches_tracked, the row is classified as 'unresolved' unless the tracked shifts already exceed BRANCH_TOL_DEG.
+
+Next step (if unresolved persists):
+  Re-apply find_local_minima on the SAME geometry at the
+  unresolved (alpha, theta) pairs — post-processing only,
+  not a full Exp_043 rerun. This is required to distinguish
+  disappearance from tracking failure.

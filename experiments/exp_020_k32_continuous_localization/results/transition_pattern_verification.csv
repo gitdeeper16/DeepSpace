@@ -1,0 +1,5 @@
+pattern,exp_018_count,exp_020_effective_count,match
+V0-V1 -> V1-V2,46,46,yes
+V1-V2 -> V2-V0,81,81,yes
+V2-V0 -> V0-V1,46,46,yes
+V2-V0 -> V1-V2,35,35,yes

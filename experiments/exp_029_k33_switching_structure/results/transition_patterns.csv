@@ -1,0 +1,4 @@
+from_edge,to_edge,total,true_switch,near_tie
+V0-V1,V1-V2,608,608,0
+V2-V0,V1-V2,608,608,0
+V2-V0,V0-V1,8,8,0

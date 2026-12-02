@@ -1,0 +1,5 @@
+from_edge,to_edge,count
+V0-V1,V1-V2,46
+V1-V2,V2-V0,81
+V2-V0,V0-V1,46
+V2-V0,V1-V2,35

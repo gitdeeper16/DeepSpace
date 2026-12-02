@@ -1,0 +1,58 @@
+{
+  "inputs": {
+    "partial_re_eval_csv": "results/partial_re_eval.csv",
+    "original_csv": "../results/magnitude_dependence.csv"
+  },
+  "constants": {
+    "match_tol_deg": 0.01,
+    "angular_step_deg": 2.0,
+    "thresholds_deg": {
+      "tight": 5.0,
+      "loose": 15.0,
+      "weak": 30.0,
+      "far": 60.0
+    }
+  },
+  "n_mismatch_rows_processed": 269,
+  "n_mismatch_rows_skipped_no_branches": 0,
+  "n_missing_minima_total": 288,
+  "total_by_class": {
+    "CONTINUOUS_TIGHT": 285,
+    "CONTINUOUS_LOOSE": 0,
+    "WEAK_CONTINUITY": 0,
+    "FAR": 0,
+    "DISCONTINUOUS": 1,
+    "NO_PREV_RAW_OR_EMPTY": 2
+  },
+  "per_alpha": {
+    "0.15": {
+      "CONTINUOUS_TIGHT": 123,
+      "CONTINUOUS_LOOSE": 0,
+      "WEAK_CONTINUITY": 0,
+      "FAR": 0,
+      "DISCONTINUOUS": 0,
+      "NO_PREV_RAW_OR_EMPTY": 1
+    },
+    "0.20": {
+      "CONTINUOUS_TIGHT": 162,
+      "CONTINUOUS_LOOSE": 0,
+      "WEAK_CONTINUITY": 0,
+      "FAR": 0,
+      "DISCONTINUOUS": 1,
+      "NO_PREV_RAW_OR_EMPTY": 1
+    }
+  },
+  "n_with_raw_ancestor_within_15deg": 285,
+  "n_without_raw_ancestor_within_15deg": 3,
+  "no_prev_raw_breakdown_by_reason": {
+    "row_missing_from_partial_csv": 2
+  },
+  "notes": [
+    "Definition (a) was used: every raw phi at theta with no match in branches_json(theta) within MATCH_TOL_DEG is counted as a missing minimum. Definition (b) is captured by the boolean has_raw_ancestor_within_15deg and the continuity_class column.",
+    "NO_PREV_RAW_OR_EMPTY indicates a COVERAGE gap, not a geometric discontinuity: the previous theta row either is absent from partial_re_eval.csv (because it was not a mismatch row and thus was not re-evaluated), or has an empty raw_phis list. It must NOT be interpreted as evidence of a new branch.",
+    "CONTINUOUS_TIGHT / CONTINUOUS_LOOSE (<= 15 deg) suggest a plausible raw-minima ancestor, i.e. possible continuity missed by track_branch. Proving continuity requires the margin signature of each minimum, which is outside this task's scope.",
+    "WEAK_CONTINUITY / FAR are intermediate; they indicate a raw ancestor exists but only at a large angular offset.",
+    "DISCONTINUOUS (> 60 deg) indicates no plausible raw ancestor within 60 deg at theta - 2.",
+    "This script performs pure post-processing: no find_local_minima call, no margin recomputation, no modification of exp_043.py or its outputs."
+  ]
+}

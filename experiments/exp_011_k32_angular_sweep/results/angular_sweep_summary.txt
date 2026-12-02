@@ -1,0 +1,17 @@
+exp_011 — K-3.2 angular magnitude sweep
+delta_theta range: -180 .. 180 deg (step 2, 181 values)
+Rotation: V0 around centroid, radius = 0.25 m
+Steps per simulation: 200
+
+Overall min stability margin: -0.175000 m @ delta_theta = -180 deg
+Overall max stability margin: 0.075000 m @ delta_theta = 0 deg
+
+First instability threshold (min_margin <= 0):
+  delta_theta = -180 deg
+  min_margin at threshold = -0.175000 m
+
+States with margin <= 0: 144/181
+
+Symmetry check |min(dt) - min(-dt)|:
+  max  = 0.000000 m
+  mean = 0.000000 m

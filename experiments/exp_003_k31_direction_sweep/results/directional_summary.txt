@@ -1,0 +1,48 @@
+exp_003 — K-3.1 directional sensitivity
+delta_d fixed at 0.10 m; steps = 200 per direction
+direction range: 0 .. 360 deg (step 15 deg, 25 values)
+
+Governing indicator: minimum stability margin
+Descriptive indicator: mean stability margin
+
+Worst direction (smallest minimum margin):
+  direction = 225.0 deg
+  min_margin = 0.021645 m
+  mean_margin = 0.062960 m
+
+Best direction (largest minimum margin):
+  direction = 60.0 deg
+  min_margin = 0.075000 m
+  mean_margin = 0.093373 m
+
+Spread (max - min of minimum margin): 0.053355 m
+Periodicity check |min(0) - min(360)|: 2.775558e-17 m
+
+Any direction with negative margin: NO
+
+Full table:
+  dir=   0.0 deg  min=+0.034831  mean=+0.073151  n_neg=0
+  dir=  15.0 deg  min=+0.043689  mean=+0.078773  n_neg=0
+  dir=  30.0 deg  min=+0.053690  mean=+0.084411  n_neg=0
+  dir=  45.0 deg  min=+0.064284  mean=+0.089438  n_neg=0
+  dir=  60.0 deg  min=+0.075000  mean=+0.093373  n_neg=0
+  dir=  75.0 deg  min=+0.075000  mean=+0.095868  n_neg=0
+  dir=  90.0 deg  min=+0.075000  mean=+0.096723  n_neg=0
+  dir= 105.0 deg  min=+0.075000  mean=+0.095868  n_neg=0
+  dir= 120.0 deg  min=+0.075000  mean=+0.093373  n_neg=0
+  dir= 135.0 deg  min=+0.064284  mean=+0.089438  n_neg=0
+  dir= 150.0 deg  min=+0.053690  mean=+0.084411  n_neg=0
+  dir= 165.0 deg  min=+0.043689  mean=+0.078773  n_neg=0
+  dir= 180.0 deg  min=+0.034831  mean=+0.073151  n_neg=0
+  dir= 195.0 deg  min=+0.027726  mean=+0.068306  n_neg=0
+  dir= 210.0 deg  min=+0.023077  mean=+0.064938  n_neg=0
+  dir= 225.0 deg  min=+0.021645  mean=+0.062960  n_neg=0
+  dir= 240.0 deg  min=+0.024175  mean=+0.061920  n_neg=0
+  dir= 255.0 deg  min=+0.031213  mean=+0.061418  n_neg=0
+  dir= 270.0 deg  min=+0.042790  mean=+0.061267  n_neg=0
+  dir= 285.0 deg  min=+0.031213  mean=+0.061418  n_neg=0
+  dir= 300.0 deg  min=+0.024175  mean=+0.061920  n_neg=0
+  dir= 315.0 deg  min=+0.021645  mean=+0.062960  n_neg=0
+  dir= 330.0 deg  min=+0.023077  mean=+0.064938  n_neg=0
+  dir= 345.0 deg  min=+0.027726  mean=+0.068306  n_neg=0
+  dir= 360.0 deg  min=+0.034831  mean=+0.073151  n_neg=0

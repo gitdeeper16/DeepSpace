@@ -1,0 +1,27 @@
+exp_010 — K-3.2 geometric response analysis (no simulation)
+Nominal: equilateral, base_radius=0.25 m, side=0.433013 m (approx)
+Perturbed: contact 0 rotated 20 deg around centroid (K-3.2)
+
+Interior angles (deg):
+  vertex  nominal   perturbed   change
+     0   60.0000    60.0000    +0.0000
+     1   60.0000    70.0000    +10.0000
+     2   60.0000    50.0000    -10.0000
+  sum    180.0000    180.0000    +0.0000
+  (sum of interior angles should be 180 deg for any triangle)
+
+Side lengths (m):
+  side  nominal   perturbed   change       rel_change
+    0   0.433013  0.383022  -0.049990  -11.5448%
+    1   0.433013  0.433013  +0.000000  +0.0000%
+    2   0.433013  0.469846  +0.036834  +8.5064%
+
+Interpretation of the angle-stability relation:
+  - Interior angle at vertex 0 is unchanged (60 deg) because all three
+    vertices lie on the same circle (base_radius) and vertices 1,2 fixed.
+    This is a geometric consequence, NOT stability invariance.
+  - The stability margin depends on the shape of the whole polygon, not
+    on a single angle. The COM projection distance to each edge changes.
+  - The side-length changes (recorded above) are the direct cause of
+    the shift in the support polygon's boundary and hence of the
+    observed decrease in minimum stability margin.

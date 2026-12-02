@@ -1,0 +1,130 @@
+{
+  "delta_alphas": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "angular_step": 2.0,
+  "path_steps": 1600,
+  "per_alpha": {
+    "0.0": {
+      "direction": "N/A",
+      "n_minima": 3,
+      "winning_margin": 0.07500000000000004,
+      "winning_edge": "V1-V2",
+      "branches_tracked": 3,
+      "n_crossovers": 0
+    },
+    "0.02": {
+      "n_thetas": 180,
+      "n_minima_set": [
+        3
+      ],
+      "branches_tracked_set": [
+        3
+      ],
+      "n_crossovers": 0,
+      "crossover_thetas": [],
+      "winning_edges": [
+        "V1-V2"
+      ],
+      "winning_margin_range": [
+        0.07500000000000004,
+        0.07500000000000004
+      ]
+    },
+    "0.05": {
+      "n_thetas": 180,
+      "n_minima_set": [
+        3
+      ],
+      "branches_tracked_set": [
+        3
+      ],
+      "n_crossovers": 0,
+      "crossover_thetas": [],
+      "winning_edges": [
+        "V1-V2"
+      ],
+      "winning_margin_range": [
+        0.07500000000000004,
+        0.07500000000000004
+      ]
+    },
+    "0.1": {
+      "n_thetas": 180,
+      "n_minima_set": [
+        3
+      ],
+      "branches_tracked_set": [
+        3
+      ],
+      "n_crossovers": 4,
+      "crossover_thetas": [
+        30.0,
+        150.0,
+        270.0,
+        270.0
+      ],
+      "winning_edges": [
+        "V0-V1",
+        "V1-V2",
+        "V2-V0"
+      ],
+      "winning_margin_range": [
+        0.053484958470133674,
+        0.07500000000000004
+      ]
+    },
+    "0.15": {
+      "n_thetas": 180,
+      "n_minima_set": [
+        2,
+        3
+      ],
+      "branches_tracked_set": [
+        1,
+        2
+      ],
+      "n_crossovers": 2,
+      "crossover_thetas": [
+        40.53,
+        259.47
+      ],
+      "winning_edges": [
+        "V0-V1",
+        "V1-V2"
+      ],
+      "winning_margin_range": [
+        0.030561442385389506,
+        0.07500000000000004
+      ]
+    },
+    "0.2": {
+      "n_thetas": 180,
+      "n_minima_set": [
+        2,
+        3
+      ],
+      "branches_tracked_set": [
+        1,
+        2
+      ],
+      "n_crossovers": 1,
+      "crossover_thetas": [
+        45.52
+      ],
+      "winning_edges": [
+        "V0-V1",
+        "V1-V2"
+      ],
+      "winning_margin_range": [
+        0.030376095644921112,
+        0.07500000000000004
+      ]
+    }
+  }
+}

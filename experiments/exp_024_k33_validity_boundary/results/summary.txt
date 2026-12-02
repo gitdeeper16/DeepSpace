@@ -1,0 +1,32 @@
+exp_024 — K-3.3 geometric validity boundary localization
+Coarse scan: 0.300..0.400 m, step 0.001
+Last valid in coarse scan:    0.343 m
+First invalid in coarse scan: 0.344 m (excessive_span)
+
+Bisection refinement (20 iterations, resolution 0.0001):
+  delta_r_crit = 0.34307 m
+  last valid:    0.34307 m
+  first invalid: 0.34307 m
+  bracket width: 0.000000 m
+
+Bisection trace:
+  delta_r=0.34350  INVALID  (excessive_span)
+  delta_r=0.34325  INVALID  (excessive_span)
+  delta_r=0.34312  INVALID  (excessive_span)
+  delta_r=0.34306  VALID  (ok)
+  delta_r=0.34309  INVALID  (excessive_span)
+  delta_r=0.34308  INVALID  (excessive_span)
+  delta_r=0.34307  VALID  (ok)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  VALID  (ok)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  INVALID  (excessive_span)
+  delta_r=0.34307  VALID  (ok)
+  delta_r=0.34307  VALID  (ok)

@@ -1,0 +1,33 @@
+exp_002 — K-3.1 parametric sweep on delta_d
+Direction fixed at 45 deg; steps = 200 per delta_d value
+delta_d range: 0.00 .. 0.20 m (step 0.01 m, 21 values)
+
+Governing indicator: minimum stability margin
+Descriptive indicator: mean stability margin
+
+No instability threshold observed within tested range.
+  max delta_d tested = 0.2000 m
+  min_margin at max delta_d = 0.056741 m
+
+Trend (min_margin as function of delta_d):
+  delta_d=0.00 m  min=+0.075000  mean=+0.083651  n_neg=0
+  delta_d=0.01 m  min=+0.073733  mean=+0.084759  n_neg=0
+  delta_d=0.02 m  min=+0.072514  mean=+0.085730  n_neg=0
+  delta_d=0.03 m  min=+0.071345  mean=+0.086574  n_neg=0
+  delta_d=0.04 m  min=+0.070222  mean=+0.087299  n_neg=0
+  delta_d=0.05 m  min=+0.069141  mean=+0.087904  n_neg=0
+  delta_d=0.06 m  min=+0.068096  mean=+0.088404  n_neg=0
+  delta_d=0.07 m  min=+0.067089  mean=+0.088804  n_neg=0
+  delta_d=0.08 m  min=+0.066119  mean=+0.089102  n_neg=0
+  delta_d=0.09 m  min=+0.065185  mean=+0.089313  n_neg=0
+  delta_d=0.10 m  min=+0.064284  mean=+0.089438  n_neg=0
+  delta_d=0.11 m  min=+0.063415  mean=+0.089484  n_neg=0
+  delta_d=0.12 m  min=+0.062575  mean=+0.089449  n_neg=0
+  delta_d=0.13 m  min=+0.061760  mean=+0.089344  n_neg=0
+  delta_d=0.14 m  min=+0.060971  mean=+0.089171  n_neg=0
+  delta_d=0.15 m  min=+0.060208  mean=+0.088934  n_neg=0
+  delta_d=0.16 m  min=+0.059469  mean=+0.088630  n_neg=0
+  delta_d=0.17 m  min=+0.058754  mean=+0.088265  n_neg=0
+  delta_d=0.18 m  min=+0.058062  mean=+0.087856  n_neg=0
+  delta_d=0.19 m  min=+0.057391  mean=+0.087459  n_neg=0
+  delta_d=0.20 m  min=+0.056741  mean=+0.087070  n_neg=0

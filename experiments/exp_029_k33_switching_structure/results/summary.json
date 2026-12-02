@@ -1,0 +1,26 @@
+{
+  "total_switch_events": 1224,
+  "true_switches": 1224,
+  "near_ties": 0,
+  "tie_fraction": 0.0,
+  "gap_stats": {
+    "min": 0.0018129999999999952,
+    "max": 0.055592,
+    "mean": 0.015584950980392158
+  },
+  "delta_r_range": [
+    0.01,
+    0.34
+  ],
+  "phi_range": [
+    90.0,
+    358.2
+  ],
+  "pattern_counts": {
+    "V0-V1->V1-V2": 608,
+    "V2-V0->V1-V2": 608,
+    "V2-V0->V0-V1": 8
+  },
+  "persistent_switches": 31,
+  "n_persistent_keys": 31
+}

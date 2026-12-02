@@ -1,0 +1,22 @@
+exp_008 — Step 0: count reconciliation
+
+exp_006 total directions:           181
+exp_006 THRESHOLD_FOUND (<=0.260):   100
+exp_006 NOT FOUND (remaining):        81
+
+exp_007 total directions scanned:    81
+exp_007 THRESHOLD_FOUND:             0
+exp_007 NO_THRESHOLD_WITHIN_RANGE:   0
+exp_007 GEOMETRIC_INVALIDITY:        81
+
+In exp_006 NOT FOUND but NOT in exp_007: []
+In exp_007 but NOT in exp_006 NOT FOUND: []
+
+Explanation for 82 vs 81:
+  exp_006 scanned directions 0,2,...,360 -> 181 values
+  But 360 deg == 0 deg (duplicate periodic point)
+  Effective unique directions in [0,360): 180
+  exp_006 THRESHOLD_FOUND (0..358): 99
+  exp_006 NOT FOUND (0..358):       81
+  exp_007 scanned exactly those 81 remaining directions.
+  The '82' figure was from a naive 181-99; correct is 180-99 = 81.

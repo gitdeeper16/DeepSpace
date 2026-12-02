@@ -1,0 +1,46 @@
+exp_043 — Partial Re-Evaluation Report
+============================================================
+
+This is a partial re-evaluation, not pure post-processing.
+See module docstring for scope and limitations.
+
+Input: audit/results/tracking_audit.csv
+Mismatch rows loaded: 269
+Target alphas: [0.15, 0.2]
+
+Reference geometry (verified deterministic):
+  com_xy            = [-9.25185854e-18 -4.62592927e-17]
+  contact_points[0] = [1.5308085e-17 2.5000000e-01]
+  contact_points[1] = [-0.21650635 -0.125     ]
+  contact_points[2] = [ 0.21650635 -0.125     ]
+  DELTA_R           = 0.1
+  PATH_STEPS        = 1600
+  PATH_AMPLITUDE    = 0.05
+
+Verdict counts (total):
+  TRACKING_FAILURE   : 269
+  RAW_GREATER        : 0
+  CONTRADICTION      : 0
+
+Per-alpha breakdown:
+  alpha = 0.15
+    n_rows            = 124
+    TRACKING_FAILURE    = 124
+    RAW_GREATER         = 0
+    CONTRADICTION       = 0
+  alpha = 0.20
+    n_rows            = 145
+    TRACKING_FAILURE    = 145
+    RAW_GREATER         = 0
+    CONTRADICTION       = 0
+
+Interpretation summary:
+  TRACKING_FAILURE:
+    raw minima count == recorded n_minima. The geometry produces exactly what the original run found. The loss is in the tracking step (branches_json), not in the geometry.
+  RAW_GREATER:
+    raw minima count > recorded n_minima. find_local_minima now finds MORE minima than the original run recorded. This may indicate the original run's find_local_minima output was post-filtered before being counted as n_minima, OR that the geometry differs. Needs scrutiny.
+  CONTRADICTION:
+    raw minima count < recorded n_minima. With identical code and identical inputs this should be impossible. Indicates either non-determinism in a dependency, or a difference in how n_minima was recorded. STOP and investigate.
+
+LIMITATION:
+  This re-evaluation uses the SAME code (exp_043.apply_k33_direction, exp_043.find_local_minima) and the SAME deterministic base_rover. It does not modify any original file. It does not write to magnitude_dependence.csv. If verdict is TRACKING_FAILURE for most rows, then the geometry is intact and the original Exp_043 narrative holds; if verdict is RAW_GREATER for many rows, the original n_minima column may need re-examination.

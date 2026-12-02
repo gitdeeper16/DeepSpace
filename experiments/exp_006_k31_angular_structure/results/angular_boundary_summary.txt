@@ -1,0 +1,18 @@
+exp_006 — K-3.1 angular structure of the instability boundary
+Directions scanned: 181 (0..360 deg, step 2)
+Method: bisection (resolution 0.001 m, range 0.100..0.260 m)
+Steps per simulation: 50
+Directions with threshold found: 99/99
+
+Core (0..358 deg) threshold statistics:
+  min  = 0.1380 m @ dir = 222
+  max  = 0.2490 m @ dir = 8
+  mean = 0.1616 m
+  std  = 0.0273 m
+
+Local minima (0):
+Local maxima (1):
+  dir=270 deg  threshold=0.1840 m
+
+Periodicity analysis (shift 120 deg):
+  120-deg residual: mean=+0.0000 m, std=0.0516 m, |max|=0.1030 m

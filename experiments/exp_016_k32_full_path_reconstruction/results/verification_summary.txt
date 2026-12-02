@@ -1,0 +1,36 @@
+exp_016 — K-3.2 full-path geometric reconstruction
+Points: 81 (0..40 deg, step 0.5)
+Path: circular, amplitude = 0.05 m, steps = 200
+Sign convention and min-over-path: matched to sim.run_simulation.
+
+Error statistics (min_margin_exp013 - min_margin_geom):
+  max |error|   = 4.978664e-07 m
+  mean |error|  = 2.229618e-07 m
+  RMS  error    = 2.660761e-07 m
+  signed range  = [-4.978664e-07, +4.784364e-07] m
+
+Mean margin comparison:
+  max |error|   = 4.918692e-07 m
+  mean |error|  = 2.444629e-07 m
+
+Threshold comparison:
+  exp_013 crossing     = 36.926099 deg
+  geometric crossing   = 36.926149 deg
+  |difference|         = 4.943010e-05 deg
+
+Limiting-edge consistency:
+  exp_013/014 edges: ['V2-V0']
+  exp_016 edges:     ['V1-V2', 'V2-V0']
+  consistent:        False
+
+Interpretation guidance:
+  - If max|error| is at float precision (order 1e-12), the full-path
+    geometric reconstruction EXACTLY reproduces exp_013, confirming
+    that the response curve is the min over the path of the signed
+    distance to the limiting edge V2-V0.
+  - If max|error| is small but nonzero (order 1e-6 or less), check
+    the RMS and the crossing difference; if they scale together,
+    the residual is likely due to float accumulation over 200 steps.
+  - If max|error| is large, the independent reconstruction differs
+    from sim.run_simulation in some structural way; the per-step
+    comparison in pointwise_margin_comparison.csv will show where.

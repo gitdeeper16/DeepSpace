@@ -1,0 +1,16 @@
+exp_025 — K-3.3 radial response characterization
+delta_r range: 0.0000 .. 0.34307 m, step 0.005
+Valid: 69/69, Invalid: 0
+
+Response statistics over valid range:
+  min_margin:  min=+0.075000  max=+0.075000  range=0.000000
+  mean_margin: min=+0.083651  max=+0.112227  range=0.028576
+  min V1-V2:   min=+0.075000  max=+0.075000  range=0.000000
+
+Interpretation guidance:
+  - If min_margin range is ~0, V1-V2 fully controls the global minimum
+    through the whole valid range.
+  - If mean_margin increases monotonically, the perturbation redistributes
+    the margin but leaves the worst case unchanged.
+  - Any deviation from these patterns would indicate a regime change
+    well inside the validity boundary.

@@ -1,0 +1,12 @@
+{
+  "total_boundary_points_all": 381,
+  "total_boundary_points_active": 200,
+  "delta_r_values_with_active_boundary": 69,
+  "n_unique_persistent_keys": 59,
+  "max_persistence_run": 31,
+  "active_per_pair": {
+    "V0-V1|V1-V2": 69,
+    "V1-V2|V2-V0": 69,
+    "V0-V1|V2-V0": 62
+  }
+}

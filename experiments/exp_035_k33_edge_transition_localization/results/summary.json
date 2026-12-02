@@ -1,0 +1,14 @@
+{
+  "delta_r_base": 0.1,
+  "n_alphas": 26,
+  "path_steps": 200,
+  "first_v1v2_appearance": {
+    "delta_alpha": 0.045,
+    "step": 116,
+    "phi_deg": 208.8,
+    "min_margin": 0.10091231629491423
+  },
+  "first_v1v2_dominant": null,
+  "min_margin_at_alpha_first": 0.075,
+  "min_margin_at_alpha_last": 0.070833
+}

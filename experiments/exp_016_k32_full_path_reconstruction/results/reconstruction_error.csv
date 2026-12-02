@@ -1,0 +1,9 @@
+metric,value
+n_points,81
+max_abs_error_min_m,4.978664e-07
+mean_abs_error_min_m,2.229618e-07
+rms_error_min_m,2.660761e-07
+max_signed_error_min_m,+4.784364e-07
+min_signed_error_min_m,-4.978664e-07
+max_abs_error_mean_m,4.918692e-07
+mean_abs_error_mean_m,2.444629e-07

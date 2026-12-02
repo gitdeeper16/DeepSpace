@@ -1,0 +1,35 @@
+exp_021 — K-3.3 radial relative position perturbation
+A = V0 (contact 0), B = COM projection
+Single-point test: delta_r = +0.080 m (radial)
+Steps per simulation: 200
+
+Single-point comparison:
+  nominal:   min=+0.075000  mean=+0.083651
+  perturbed: min=+0.075000  mean=+0.094591
+  delta(min)=+0.000000  delta(mean)=+0.010940
+
+Radial sweep (delta_r from 0 to 0.20, step 0.01):
+  delta_r=0.000  OK        min= +0.075000  mean= +0.083651
+  delta_r=0.010  OK        min= +0.075000  mean= +0.085276
+  delta_r=0.020  OK        min= +0.075000  mean= +0.086815
+  delta_r=0.030  OK        min= +0.075000  mean= +0.088277
+  delta_r=0.040  OK        min= +0.075000  mean= +0.089670
+  delta_r=0.050  OK        min= +0.075000  mean= +0.090990
+  delta_r=0.060  OK        min= +0.075000  mean= +0.092249
+  delta_r=0.070  OK        min= +0.075000  mean= +0.093449
+  delta_r=0.080  OK        min= +0.075000  mean= +0.094591
+  delta_r=0.090  OK        min= +0.075000  mean= +0.095685
+  delta_r=0.100  OK        min= +0.075000  mean= +0.096723
+  delta_r=0.110  OK        min= +0.075000  mean= +0.097721
+  delta_r=0.120  OK        min= +0.075000  mean= +0.098669
+  delta_r=0.130  OK        min= +0.075000  mean= +0.099582
+  delta_r=0.140  OK        min= +0.075000  mean= +0.100450
+  delta_r=0.150  OK        min= +0.075000  mean= +0.101287
+  delta_r=0.160  OK        min= +0.075000  mean= +0.102084
+  delta_r=0.170  OK        min= +0.075000  mean= +0.102852
+  delta_r=0.180  OK        min= +0.075000  mean= +0.103587
+  delta_r=0.190  OK        min= +0.075000  mean= +0.104294
+  delta_r=0.200  OK        min= +0.075000  mean= +0.104974
+
+No geometric invalidity within [0, 0.20] m
+No negative min_margin within [0, 0.20] m

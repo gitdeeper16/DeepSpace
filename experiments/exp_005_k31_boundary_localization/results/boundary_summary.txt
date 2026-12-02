@@ -1,0 +1,46 @@
+exp_005 — K-3.1 instability boundary localization
+Source: exp_004 joint_sweep.csv (1533 states)
+Critical directions (any negative in exp_004): 35
+Critical direction range: 185..355 deg
+Refinement step: 0.001 m; search window: +/-0.02 m around coarse threshold
+
+Refined thresholds (direction -> first delta_d with min_margin <= 0):
+  dir=185 deg  coarse=0.1900 m  refined=0.1890 m  min_at_thr=-0.000021 m
+  dir=190 deg  coarse=0.1800 m  refined=0.1760 m  min_at_thr=-0.000319 m
+  dir=195 deg  coarse=0.1700 m  refined=0.1650 m  min_at_thr=-0.000253 m
+  dir=200 deg  coarse=0.1600 m  refined=0.1560 m  min_at_thr=-0.000006 m
+  dir=205 deg  coarse=0.1500 m  refined=0.1500 m  min_at_thr=-0.000242 m
+  dir=210 deg  coarse=0.1500 m  refined=0.1450 m  min_at_thr=-0.000217 m
+  dir=215 deg  coarse=0.1500 m  refined=0.1420 m  min_at_thr=-0.000533 m
+  dir=220 deg  coarse=0.1400 m  refined=0.1390 m  min_at_thr=-0.000201 m
+  dir=225 deg  coarse=0.1400 m  refined=0.1380 m  min_at_thr=-0.000360 m
+  dir=230 deg  coarse=0.1400 m  refined=0.1380 m  min_at_thr=-0.000493 m
+  dir=235 deg  coarse=0.1400 m  refined=0.1390 m  min_at_thr=-0.000598 m
+  dir=240 deg  coarse=0.1400 m  refined=0.1400 m  min_at_thr=-0.000025 m
+  dir=245 deg  coarse=0.1500 m  refined=0.1440 m  min_at_thr=-0.000604 m
+  dir=250 deg  coarse=0.1500 m  refined=0.1480 m  min_at_thr=-0.000368 m
+  dir=255 deg  coarse=0.1600 m  refined=0.1540 m  min_at_thr=-0.000461 m
+  dir=260 deg  coarse=0.1700 m  refined=0.1610 m  min_at_thr=-0.000066 m
+  dir=265 deg  coarse=0.1800 m  refined=0.1710 m  min_at_thr=-0.000208 m
+  dir=270 deg  coarse=0.1900 m  refined=0.1840 m  min_at_thr=-0.000507 m
+  dir=275 deg  coarse=0.1800 m  refined=0.1710 m  min_at_thr=-0.000208 m
+  dir=280 deg  coarse=0.1700 m  refined=0.1610 m  min_at_thr=-0.000066 m
+  dir=285 deg  coarse=0.1600 m  refined=0.1540 m  min_at_thr=-0.000461 m
+  dir=290 deg  coarse=0.1500 m  refined=0.1480 m  min_at_thr=-0.000368 m
+  dir=295 deg  coarse=0.1500 m  refined=0.1440 m  min_at_thr=-0.000604 m
+  dir=300 deg  coarse=0.1400 m  refined=0.1400 m  min_at_thr=-0.000025 m
+  dir=305 deg  coarse=0.1400 m  refined=0.1390 m  min_at_thr=-0.000598 m
+  dir=310 deg  coarse=0.1400 m  refined=0.1380 m  min_at_thr=-0.000493 m
+  dir=315 deg  coarse=0.1400 m  refined=0.1380 m  min_at_thr=-0.000360 m
+  dir=320 deg  coarse=0.1400 m  refined=0.1390 m  min_at_thr=-0.000201 m
+  dir=325 deg  coarse=0.1500 m  refined=0.1420 m  min_at_thr=-0.000533 m
+  dir=330 deg  coarse=0.1500 m  refined=0.1450 m  min_at_thr=-0.000217 m
+  dir=335 deg  coarse=0.1500 m  refined=0.1500 m  min_at_thr=-0.000242 m
+  dir=340 deg  coarse=0.1600 m  refined=0.1560 m  min_at_thr=-0.000006 m
+  dir=345 deg  coarse=0.1700 m  refined=0.1650 m  min_at_thr=-0.000253 m
+  dir=350 deg  coarse=0.1800 m  refined=0.1760 m  min_at_thr=-0.000319 m
+  dir=355 deg  coarse=0.1900 m  refined=0.1890 m  min_at_thr=-0.000021 m
+
+Directions with refined threshold: 35/35
+Threshold range: 0.1380 .. 0.1890 m
+Most sensitive direction (smallest threshold): 225 deg @ 0.1380 m

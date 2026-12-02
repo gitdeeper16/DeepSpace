@@ -1,0 +1,218 @@
+================================================================================
+exp_043 — FINAL AUDIT SUMMARY
+Post-Run Local-Minimum Tracking Audit
+================================================================================
+
+Document type  : Experimental close-out report
+Created        : post-processing only
+Scope          : audit/results/ (all artifacts listed in Section 7)
+Location       : audit/results/FINAL_audit_summary.txt
+
+--------------------------------------------------------------------------------
+1. SCOPE AND CONSTRAINTS
+--------------------------------------------------------------------------------
+
+This audit was performed entirely as post-processing on top of the existing
+Exp_043 outputs. The following constraints were observed throughout:
+
+  - exp_043.py was NOT modified.
+  - Exp_043 was NOT re-run.
+  - No original experiment file was altered.
+  - No geometric margin was recomputed except in the isolated
+    partial-re-evaluation step (4.0), which used the same deterministic
+    code and the same deterministic base geometry as the original run.
+  - All scripts are deterministic and reproducible.
+
+Data sources:
+  - results/magnitude_dependence.csv          (original Exp_043 output)
+  - audit/results/tracking_audit.csv          (stage 4.0, tracking audit)
+  - audit/results/partial_re_eval.csv         (stage 4.0, re-evaluation)
+  - audit/results/missing_minima_classification.csv  (stage 4.1)
+  - audit/results/raw_minima_continuity.csv          (stage 4.2)
+
+--------------------------------------------------------------------------------
+2. METHODOLOGICAL CHAIN AND SUMMARY OF NUMBERS
+--------------------------------------------------------------------------------
+
+Four stages were executed in order. Each stage narrowed the question left
+open by the previous one.
+
+  Stage 4.0a — tracking_audit.py
+      Loaded the original magnitude_dependence.csv (901 rows).
+      Identified all rows where n_minima != branches_tracked.
+      Result: mismatches occur ONLY at delta_alpha in {0.15, 0.20}.
+              124 mismatch rows at 0.15, 145 at 0.20 (269 total).
+
+  Stage 4.0b — partial_re_evaluation.py
+      Re-evaluated find_local_minima on the SAME geometry (deterministic
+      base_rover verified) for every mismatch row.
+      Result: in all 269/269 mismatch rows, the raw minima count equals
+              the recorded n_minima.
+              => The geometric detector output is consistent with the
+                 original n_minima column. The discrepancy is not in
+                 the detector.
+
+  Stage 4.1 — missing_minima_classification.py
+      Classified the 288 omitted minima by comparing them against the
+      TRACKED branches at theta - 2 degrees.
+      Result: 288/288 FAR_FROM_ANCESTOR (no tracked ancestor within 15 deg).
+              => No omitted minimum has a tracked ancestor within the
+                 tracking tolerance at the previous angle.
+
+  Stage 4.2 — raw_minima_continuity.py
+      Classified the same 288 omitted minima by comparing them against
+      the RAW minima at theta - 2 degrees.
+      Result: 285/288 CONTINUOUS_TIGHT (<= 5 deg),
+              1/288  DISCONTINUOUS (> 60 deg),
+              2/288  NO_PREV_RAW_OR_EMPTY (coverage gap, not discontinuity).
+              => The omitted minima have raw ancestors within 5 deg at
+                 the previous angle, but those ancestors were themselves
+                 not present in the tracked-branch record.
+
+Summary table:
+
+  +----------+------------------------------------------------+---------+
+  | Stage    | Measurement                                    | Result  |
+  +----------+------------------------------------------------+---------+
+  | 4.0      | Rows with matching raw and recorded minima     | 269/269 |
+  |          | counts                                         |         |
+  | 4.1      | Omitted minima classified FAR_FROM_ANCESTOR    | 288/288 |
+  | 4.2      | CONTINUOUS_TIGHT (<= 5 deg)                    | 285/288 |
+  | 4.2      | DISCONTINUOUS (> 60 deg)                       |   1/288 |
+  | 4.2      | NO_PREV_RAW_OR_EMPTY                           |   2/288 |
+  +----------+------------------------------------------------+---------+
+
+Notes on the table:
+
+  (i)  The 4.0 result concerns COUNT agreement only, not per-minimum
+       identity matching. It establishes that the number of minima
+       found by the detector matches the number recorded in the CSV
+       at every mismatch row. It does NOT establish that each recorded
+       minimum corresponds to the same physical minimum as in the
+       original run. Per-minimum identity matching was not performed
+       explicitly, though it is implied by the determinism verified
+       in 4.0.
+
+  (ii) Stages 4.1 and 4.2 use DIFFERENT ancestor criteria:
+         4.1 compares against tracked branches at theta - 2;
+         4.2 compares against raw minima at theta - 2.
+       The two results are therefore not contradictory — they answer
+       different questions about the same omitted minima.
+
+--------------------------------------------------------------------------------
+3. FINDING
+--------------------------------------------------------------------------------
+
+The original branch-tracking record systematically under-represents the
+local minima detected by the geometric evaluator at perturbation
+magnitudes of 0.15 m and 0.20 m. Raw-minimum continuity analysis shows
+that 285 of 288 omitted minima have a preceding raw minimum within 5
+degrees.
+
+--------------------------------------------------------------------------------
+4. INTERPRETATION
+--------------------------------------------------------------------------------
+
+The discrepancy is consistent with a persistent tracking-history failure:
+minima remain represented in the raw geometric detection while being
+absent from the tracked-branch record. The available evidence does not
+localize the first loss event or establish the complete identity history
+of individual branches.
+
+--------------------------------------------------------------------------------
+5. WHAT THE EVIDENCE DOES NOT ESTABLISH
+--------------------------------------------------------------------------------
+
+The following statements are NOT supported by the data and must not be
+inferred from this audit:
+
+  - The first-loss event for any omitted minimum is NOT localized.
+  - The complete identity history of individual branches is NOT
+    established.
+  - It is NOT established that an omitted minimum first appeared at
+    theta or theta - 2. The partial_re_eval.csv covers only mismatch
+    rows; non-mismatch rows were not re-evaluated.
+  - It is NOT established that track_branch cannot recover an omitted
+    minimum. The audit shows the current prev_phi does not contain it,
+    not that recovery is impossible under different conditions.
+  - n_minima is a detected-local-minima count, not an independent
+    proof of branch identity or persistence. Its equality with the
+    raw detector count (4.0) confirms count agreement, not per-minimum
+    identity match.
+  - The 2 NO_PREV_RAW_OR_EMPTY cases reflect a coverage gap in
+    partial_re_eval.csv (non-mismatch rows were not re-evaluated),
+    not a geometric discontinuity.
+
+--------------------------------------------------------------------------------
+6. IMPLICATIONS FOR EXP_043 REPORTING
+--------------------------------------------------------------------------------
+
+  - At delta_alpha in {0.15, 0.20}, branches_tracked does NOT represent
+    the number of geometrically detected local minima.
+  - The correct detected-minima count at these magnitudes is n_minima.
+  - The gap between n_minima and branches_tracked is NOT evidence of
+    geometric branch appearance, geometric branch disappearance, or a
+    tracking failure at the exact moment of observation. It is evidence
+    of a persistent under-representation of tracked branches relative
+    to detected minima.
+  - Any downstream analysis that relied on branches_tracked as a proxy
+    for the number of geometric branches at delta_alpha in {0.15, 0.20}
+    should be revisited with this distinction in mind.
+
+--------------------------------------------------------------------------------
+7. AUDIT ARTIFACTS PRODUCED
+--------------------------------------------------------------------------------
+
+All artifacts live under audit/results/:
+
+  4.0a  tracking_audit.csv
+        tracking_audit_summary.json
+        report.txt
+
+  4.0b  partial_re_eval.csv
+        partial_re_eval_summary.json
+        partial_re_eval_report.txt
+
+  4.1   missing_minima_classification.csv
+        missing_minima_classification_summary.json
+
+  4.2   raw_minima_continuity.csv
+        raw_minima_continuity_summary.json
+
+  Close-out
+        FINAL_audit_summary.txt   (this file)
+
+Scripts live under audit/:
+
+  tracking_audit.py
+  partial_re_evaluation.py
+  missing_minima_classification.py
+  raw_minima_continuity.py
+
+--------------------------------------------------------------------------------
+8. REPRODUCIBILITY
+--------------------------------------------------------------------------------
+
+  - All scripts are pure Python 3 with numpy only (no additional
+    external dependencies beyond those already required by exp_043.py).
+  - All scripts operate on the existing CSV/JSON artifacts. They do
+    not require any external state.
+  - Re-running any script on the same inputs produces identical
+    outputs.
+  - Determinism was explicitly verified for sim.build_rover and for
+    find_local_minima in stage 4.0.
+
+--------------------------------------------------------------------------------
+9. CLOSE-OUT STATEMENT
+--------------------------------------------------------------------------------
+
+The investigation is closed without modifying Exp_043 and without
+re-running it. No conclusion extends beyond the evidence documented
+in this report. The distinction between detected minima (n_minima) and
+tracked branches (branches_tracked) is preserved throughout and is
+identified as the key interpretive point for any downstream use of the
+Exp_043 outputs at delta_alpha in {0.15, 0.20}.
+
+================================================================================
+END OF REPORT
+================================================================================

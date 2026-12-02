@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: "DeepSpace: A Resource-Aware Framework for Coupled Visual Navigation and Autonomous Replanning in GPS-Denied Environments"
+abstract: >
+  A proposed experimental framework for uncertainty-aware, resource-aware
+  autonomous mission planning for lunar surface rovers in GPS-denied
+  environments. This is a research proposal; experimental results are pending.
+authors:
+  - family-names: Baladi
+    given-names: Samir
+    orcid: "https://orcid.org/0009-0003-8903-0029"
+    email: gitdeeper@gmail.com
+    affiliation: "Ronin Institute / Rite of Renaissance"
+version: 0.1.0
+date-released: 2026-11-30
+license: CC-BY-4.0
+doi: "10.5281/zenodo.24656840"
+keywords:
+  - lunar robotics
+  - autonomous navigation
+  - GPS-denied environments
+  - visual odometry
+  - localization uncertainty
+  - autonomous replanning
+  - resource-aware planning
+  - mission utility
+  - space robotics

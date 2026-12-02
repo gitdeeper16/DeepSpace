@@ -1,0 +1,26 @@
+exp_020 — K-3.2 continuous transition localization
+Angles: 81 (0..40 deg, step 0.5)
+Path: circular, amplitude = 0.05 m
+Method: bisection on (m_i - m_j) over phi in [0, 2pi)
+
+Root solving:
+  total ties found (all pairs): 418
+  effective transitions:       208
+  non-effective ties:          210
+  residual: min=0.000e+00 m, mean=2.693e-17 m, max=1.388e-16 m
+
+Pattern verification vs exp_018 (sampled):
+  V0-V1 -> V1-V2: exp_018=46, exp_020=46, match
+  V1-V2 -> V2-V0: exp_018=81, exp_020=81, match
+  V2-V0 -> V0-V1: exp_018=46, exp_020=46, match
+  V2-V0 -> V1-V2: exp_018=35, exp_020=35, match
+
+Sampled vs continuous locations (nearest match):
+  mean |delta_phi| = 1.073496e-01 deg
+  max  |delta_phi| = 2.235586e-01 deg
+  The expected sampling error at resolution 1600 is 360/1600 = 0.225 deg.
+
+Success criteria check:
+  Reproduce 208 transitions? -> effective = 208 (YES)
+  Match 4 patterns? -> see table above
+  Locations converge? -> see mean/max |delta_phi|

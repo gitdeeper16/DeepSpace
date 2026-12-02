@@ -1,0 +1,39 @@
+exp_004 — K-3.1 joint magnitude-direction sweep
+delta_d range: 0.00 .. 0.20 m (step 0.01, 21 values)
+direction range: 0 .. 360 deg (step 5.0, 73 values)
+total states: 1533  (steps per state: 200)
+
+Overall minimum stability margin (over 0..355 deg):
+  min_margin = -0.039010 m
+  at delta_d = 0.20 m, direction = 235.0 deg
+
+States approaching or crossing zero:
+  n_negative (min < 0)     = 184
+  n_near_zero (min <= 5mm) = 221
+  first negative at delta_d = 0.14 m, direction = 220.0 deg (min = -0.000763 m)
+
+Worst direction per delta_d:
+  delta_d=0.00 m  worst_dir=   0.0 deg  min=+0.075000 m
+  delta_d=0.01 m  worst_dir= 210.0 deg  min=+0.069972 m
+  delta_d=0.02 m  worst_dir= 215.0 deg  min=+0.064876 m
+  delta_d=0.03 m  worst_dir= 215.0 deg  min=+0.059703 m
+  delta_d=0.04 m  worst_dir= 215.0 deg  min=+0.054470 m
+  delta_d=0.05 m  worst_dir= 215.0 deg  min=+0.049178 m
+  delta_d=0.06 m  worst_dir= 220.0 deg  min=+0.043815 m
+  delta_d=0.07 m  worst_dir= 220.0 deg  min=+0.038359 m
+  delta_d=0.08 m  worst_dir= 220.0 deg  min=+0.032855 m
+  delta_d=0.09 m  worst_dir= 220.0 deg  min=+0.027303 m
+  delta_d=0.10 m  worst_dir= 225.0 deg  min=+0.021645 m
+  delta_d=0.11 m  worst_dir= 225.0 deg  min=+0.015901 m
+  delta_d=0.12 m  worst_dir= 225.0 deg  min=+0.010121 m
+  delta_d=0.13 m  worst_dir= 225.0 deg  min=+0.004307 m
+  delta_d=0.14 m  worst_dir= 310.0 deg  min=-0.001697 m
+  delta_d=0.15 m  worst_dir= 230.0 deg  min=-0.007738 m
+  delta_d=0.16 m  worst_dir= 230.0 deg  min=-0.013802 m
+  delta_d=0.17 m  worst_dir= 235.0 deg  min=-0.019972 m
+  delta_d=0.18 m  worst_dir= 235.0 deg  min=-0.026306 m
+  delta_d=0.19 m  worst_dir= 305.0 deg  min=-0.032656 m
+  delta_d=0.20 m  worst_dir= 235.0 deg  min=-0.039010 m
+
+Distinct worst directions across delta_d values: 9 -> [np.float64(0.0), np.float64(210.0), np.float64(215.0), np.float64(220.0), np.float64(225.0), np.float64(230.0), np.float64(235.0), np.float64(305.0), np.float64(310.0)]
+  => worst direction CHANGES with delta_d magnitude.

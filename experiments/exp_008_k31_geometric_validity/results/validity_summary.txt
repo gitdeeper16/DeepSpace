@@ -1,0 +1,101 @@
+exp_008 — K-3.1 geometric validity boundary characterization
+Directions characterized: 81
+Search range: 0.260 .. 1.000 m (bisection, tol 0.001)
+
+Outcome distribution:
+  INVALID_TRANSITION (found exact first_invalid): 81
+  INVALID_AT_START    (invalid at 0.260):         0
+  VALID_AT_END        (still valid at 1.000):     0
+
+Transition statistics (first_invalid_delta_d):
+  min  = 0.3170 m @ dir = 60
+  max  = 0.3940 m @ dir = 10
+  mean = 0.3368 m
+
+Last valid delta_d (last_valid_delta_d):
+  min  = 0.3160 m
+  max  = 0.3940 m
+  mean = 0.3360 m
+
+Full table (direction, status, first_invalid, last_valid, stability_thr, gap):
+  dir= 10  INVALID_TRANSITION    first_inv=  0.394  last_val=  0.394  stab_thr=     --  gap=     --
+  dir= 12  INVALID_TRANSITION    first_inv=  0.388  last_val=  0.387  stab_thr=     --  gap=     --
+  dir= 14  INVALID_TRANSITION    first_inv=  0.382  last_val=  0.381  stab_thr=     --  gap=     --
+  dir= 16  INVALID_TRANSITION    first_inv=  0.376  last_val=  0.375  stab_thr=     --  gap=     --
+  dir= 18  INVALID_TRANSITION    first_inv=  0.371  last_val=   0.37  stab_thr=     --  gap=     --
+  dir= 20  INVALID_TRANSITION    first_inv=  0.365  last_val=  0.364  stab_thr=     --  gap=     --
+  dir= 22  INVALID_TRANSITION    first_inv=   0.36  last_val=   0.36  stab_thr=     --  gap=     --
+  dir= 24  INVALID_TRANSITION    first_inv=  0.355  last_val=  0.355  stab_thr=     --  gap=     --
+  dir= 26  INVALID_TRANSITION    first_inv=  0.351  last_val=   0.35  stab_thr=     --  gap=     --
+  dir= 28  INVALID_TRANSITION    first_inv=  0.347  last_val=  0.347  stab_thr=     --  gap=     --
+  dir= 30  INVALID_TRANSITION    first_inv=  0.343  last_val=  0.342  stab_thr=     --  gap=     --
+  dir= 32  INVALID_TRANSITION    first_inv=   0.34  last_val=  0.339  stab_thr=     --  gap=     --
+  dir= 34  INVALID_TRANSITION    first_inv=  0.337  last_val=  0.336  stab_thr=     --  gap=     --
+  dir= 36  INVALID_TRANSITION    first_inv=  0.334  last_val=  0.333  stab_thr=     --  gap=     --
+  dir= 38  INVALID_TRANSITION    first_inv=  0.331  last_val=   0.33  stab_thr=     --  gap=     --
+  dir= 40  INVALID_TRANSITION    first_inv=  0.329  last_val=  0.328  stab_thr=     --  gap=     --
+  dir= 42  INVALID_TRANSITION    first_inv=  0.326  last_val=  0.326  stab_thr=     --  gap=     --
+  dir= 44  INVALID_TRANSITION    first_inv=  0.324  last_val=  0.324  stab_thr=     --  gap=     --
+  dir= 46  INVALID_TRANSITION    first_inv=  0.323  last_val=  0.322  stab_thr=     --  gap=     --
+  dir= 48  INVALID_TRANSITION    first_inv=  0.321  last_val=  0.321  stab_thr=     --  gap=     --
+  dir= 50  INVALID_TRANSITION    first_inv=   0.32  last_val=  0.319  stab_thr=     --  gap=     --
+  dir= 52  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.319  stab_thr=     --  gap=     --
+  dir= 54  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.318  stab_thr=     --  gap=     --
+  dir= 56  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir= 58  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir= 60  INVALID_TRANSITION    first_inv=  0.317  last_val=  0.316  stab_thr=     --  gap=     --
+  dir= 62  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir= 64  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir= 66  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.318  stab_thr=     --  gap=     --
+  dir= 68  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.319  stab_thr=     --  gap=     --
+  dir= 70  INVALID_TRANSITION    first_inv=   0.32  last_val=  0.319  stab_thr=     --  gap=     --
+  dir= 72  INVALID_TRANSITION    first_inv=  0.321  last_val=  0.321  stab_thr=     --  gap=     --
+  dir= 74  INVALID_TRANSITION    first_inv=  0.323  last_val=  0.322  stab_thr=     --  gap=     --
+  dir= 76  INVALID_TRANSITION    first_inv=  0.324  last_val=  0.324  stab_thr=     --  gap=     --
+  dir= 78  INVALID_TRANSITION    first_inv=  0.326  last_val=  0.326  stab_thr=     --  gap=     --
+  dir= 80  INVALID_TRANSITION    first_inv=  0.329  last_val=  0.328  stab_thr=     --  gap=     --
+  dir= 82  INVALID_TRANSITION    first_inv=  0.331  last_val=   0.33  stab_thr=     --  gap=     --
+  dir= 84  INVALID_TRANSITION    first_inv=  0.334  last_val=  0.333  stab_thr=     --  gap=     --
+  dir= 86  INVALID_TRANSITION    first_inv=  0.337  last_val=  0.336  stab_thr=     --  gap=     --
+  dir= 88  INVALID_TRANSITION    first_inv=   0.34  last_val=  0.339  stab_thr=     --  gap=     --
+  dir= 90  INVALID_TRANSITION    first_inv=  0.343  last_val=  0.342  stab_thr=     --  gap=     --
+  dir= 92  INVALID_TRANSITION    first_inv=   0.34  last_val=  0.339  stab_thr=     --  gap=     --
+  dir= 94  INVALID_TRANSITION    first_inv=  0.337  last_val=  0.336  stab_thr=     --  gap=     --
+  dir= 96  INVALID_TRANSITION    first_inv=  0.334  last_val=  0.333  stab_thr=     --  gap=     --
+  dir= 98  INVALID_TRANSITION    first_inv=  0.331  last_val=   0.33  stab_thr=     --  gap=     --
+  dir=100  INVALID_TRANSITION    first_inv=  0.329  last_val=  0.328  stab_thr=     --  gap=     --
+  dir=102  INVALID_TRANSITION    first_inv=  0.326  last_val=  0.326  stab_thr=     --  gap=     --
+  dir=104  INVALID_TRANSITION    first_inv=  0.324  last_val=  0.324  stab_thr=     --  gap=     --
+  dir=106  INVALID_TRANSITION    first_inv=  0.323  last_val=  0.322  stab_thr=     --  gap=     --
+  dir=108  INVALID_TRANSITION    first_inv=  0.321  last_val=  0.321  stab_thr=     --  gap=     --
+  dir=110  INVALID_TRANSITION    first_inv=   0.32  last_val=  0.319  stab_thr=     --  gap=     --
+  dir=112  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.319  stab_thr=     --  gap=     --
+  dir=114  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.318  stab_thr=     --  gap=     --
+  dir=116  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir=118  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir=120  INVALID_TRANSITION    first_inv=  0.317  last_val=  0.316  stab_thr=     --  gap=     --
+  dir=122  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir=124  INVALID_TRANSITION    first_inv=  0.318  last_val=  0.317  stab_thr=     --  gap=     --
+  dir=126  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.318  stab_thr=     --  gap=     --
+  dir=128  INVALID_TRANSITION    first_inv=  0.319  last_val=  0.319  stab_thr=     --  gap=     --
+  dir=130  INVALID_TRANSITION    first_inv=   0.32  last_val=  0.319  stab_thr=     --  gap=     --
+  dir=132  INVALID_TRANSITION    first_inv=  0.321  last_val=  0.321  stab_thr=     --  gap=     --
+  dir=134  INVALID_TRANSITION    first_inv=  0.323  last_val=  0.322  stab_thr=     --  gap=     --
+  dir=136  INVALID_TRANSITION    first_inv=  0.324  last_val=  0.324  stab_thr=     --  gap=     --
+  dir=138  INVALID_TRANSITION    first_inv=  0.326  last_val=  0.326  stab_thr=     --  gap=     --
+  dir=140  INVALID_TRANSITION    first_inv=  0.329  last_val=  0.328  stab_thr=     --  gap=     --
+  dir=142  INVALID_TRANSITION    first_inv=  0.331  last_val=   0.33  stab_thr=     --  gap=     --
+  dir=144  INVALID_TRANSITION    first_inv=  0.334  last_val=  0.333  stab_thr=     --  gap=     --
+  dir=146  INVALID_TRANSITION    first_inv=  0.337  last_val=  0.336  stab_thr=     --  gap=     --
+  dir=148  INVALID_TRANSITION    first_inv=   0.34  last_val=  0.339  stab_thr=     --  gap=     --
+  dir=150  INVALID_TRANSITION    first_inv=  0.343  last_val=  0.342  stab_thr=     --  gap=     --
+  dir=152  INVALID_TRANSITION    first_inv=  0.347  last_val=  0.347  stab_thr=     --  gap=     --
+  dir=154  INVALID_TRANSITION    first_inv=  0.351  last_val=   0.35  stab_thr=     --  gap=     --
+  dir=156  INVALID_TRANSITION    first_inv=  0.355  last_val=  0.355  stab_thr=     --  gap=     --
+  dir=158  INVALID_TRANSITION    first_inv=   0.36  last_val=   0.36  stab_thr=     --  gap=     --
+  dir=160  INVALID_TRANSITION    first_inv=  0.365  last_val=  0.364  stab_thr=     --  gap=     --
+  dir=162  INVALID_TRANSITION    first_inv=  0.371  last_val=   0.37  stab_thr=     --  gap=     --
+  dir=164  INVALID_TRANSITION    first_inv=  0.376  last_val=  0.375  stab_thr=     --  gap=     --
+  dir=166  INVALID_TRANSITION    first_inv=  0.382  last_val=  0.381  stab_thr=     --  gap=     --
+  dir=168  INVALID_TRANSITION    first_inv=  0.388  last_val=  0.387  stab_thr=     --  gap=     --
+  dir=170  INVALID_TRANSITION    first_inv=  0.394  last_val=  0.394  stab_thr=     --  gap=     --

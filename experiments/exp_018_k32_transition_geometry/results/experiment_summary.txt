@@ -1,0 +1,32 @@
+exp_018 — K-3.2 edge transition geometry
+Angles: 81 (0..40 deg, step 0.5)
+Path: circular, amplitude = 0.05 m, steps = 200
+Total evaluations: 16200
+Total transitions: 208
+
+Transition patterns (from -> to) counts:
+  V1-V2 -> V2-V0: 81
+  V2-V0 -> V0-V1: 46
+  V0-V1 -> V1-V2: 46
+  V2-V0 -> V1-V2: 35
+
+Tie error at transitions (min - second):
+  min  = 2.775558e-17 m
+  mean = 5.737468e-04 m
+  max  = 1.363835e-03 m
+  frac < 1e-6 m: 0.0048
+
+Transition spacing along path (steps, 200 per revolution):
+  min  = 4 steps (7.2 deg)
+  mean = 52.57 steps (94.6 deg)
+  max  = 67 steps (120.6 deg)
+
+Interpretation guidance:
+  - If the same 3 patterns dominate and tie_error ~ 0 at every
+    transition, the transitions occur at structural ties between
+    edges, not at arbitrary points.
+  - If pattern counts are balanced and spacing has a stable
+    distribution, the transitions have a geometric rhythm that
+    is preserved across delta_theta.
+  - If patterns change with delta_theta, the transition geometry
+    itself depends on the perturbation, not only on the path.

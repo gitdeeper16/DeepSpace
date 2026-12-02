@@ -1,0 +1,34 @@
+exp_009 — K-3.2 Relative Angle Change (isolated)
+Metric: minimum static stability margin (signed distance to support boundary, m)
+Model: 3-contact rover, equilateral support triangle, base_radius = 0.25 m
+Perturbation: one contact rotated on circular arc around centroid,
+              rotation radius = 0.250000 m,
+              delta_theta = 20.00 deg (contact index 0)
+
+Geometry record (informational, not a tested variable):
+  interior angle at contact 0:
+    nominal  = 60.0000 deg
+    perturbed= 60.0000 deg  (change = +0.0000 deg)
+  side lengths:
+    side 0 : nominal=0.433013 m, perturbed=0.383022 m (delta = -0.049990 m)
+    side 1 : nominal=0.433013 m, perturbed=0.433013 m (delta = +0.000000 m)
+    side 2 : nominal=0.433013 m, perturbed=0.469846 m (delta = +0.036834 m)
+
+Nominal baseline:
+  min  = 0.075000 m
+  max  = 0.100000 m
+  mean = 0.083651 m
+  std  = 0.007556 m
+  steps with negative margin = 0
+
+K-3.2 perturbed:
+  min  = 0.035506 m
+  max  = 0.116966 m
+  mean = 0.073154 m
+  std  = 0.024476 m
+  steps with negative margin = 0
+
+Comparison:
+  delta(min)  = -0.039494 m
+  delta(mean) = -0.010497 m
+  interpretation: margin decreased
