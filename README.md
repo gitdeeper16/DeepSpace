@@ -11,8 +11,10 @@
 [![OSF Preregistration](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F6WAQK-purple)](https://doi.org/10.17605/OSF.IO/6WAQK)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8903--0029-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-8903-0029)
-[![Version](https://img.shields.io/badge/Version-0.2.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-0.5.0-blue)](CHANGELOG.md)
 [![K-3.x record](https://img.shields.io/badge/K--3.x%20record-43%20experiments-informational)](K3_Experimental_Record.md)
+[![v0.4.0 experiments](https://img.shields.io/badge/v0.4.0-10%20experiments%20documented-blueviolet)](docs/v0.4.0/FINAL_CLOSURE_v0.4.0.md)
+[![v0.5.0 extraction](https://img.shields.io/badge/v0.5.0-43%20evidence%20entries-green)](docs/v0.5.0/CLOSURE_v0.5.0.md)
 [![Integrated model](https://img.shields.io/badge/Integrated%20model-not%20authorized-lightgrey)](#authorization-principle)
 
 [**K-3.x Experimental Record**](K3_Experimental_Record.md) ·
@@ -26,10 +28,10 @@
 ---
 
 > [!IMPORTANT]
-> **What exists today.** A geometric experimental record (K-3.x, 43 experiment directories) and a conceptual research design with twelve figures. **What does not exist.** An integrated navigation-and-replanning implementation, an integrated simulation, a validated visual-navigation or replanning engine, and any experimental validation of the final model. Protocol v0.2 has not been published.
+> **What exists today.** A geometric experimental record (K-3.x, 43 experiment directories), a conceptual research design with twelve figures, an experimental investigation record (v0.4.0, 10 experiments: DS-EXP-01 through DS-EXP-10), and a scientific extraction record (v0.5.0, 43 evidence entries, 6 findings, 4 contributions). **What does not exist.** An integrated navigation-and-replanning implementation, an integrated simulation, a validated visual-navigation or replanning engine, and any experimental validation of the final model. Protocol v0.2 has not been published.
 
 > [!NOTE]
-> **Status snapshot: 2026-12-01 (v0.2.0).** Review-level status (A–F) lives in each review's own record and in [`PROJECT_STATUS.md`](PROJECT_STATUS.md). This README does not replicate or override those records.
+> **Status snapshot: 2026-12-03 (v0.5.0).** v0.4.0 (Experimental Investigation) and v0.5.0 (Scientific Extraction) are both **CLOSED**. Review-level status (A–F) lives in each review's own record and in [`PROJECT_STATUS.md`](PROJECT_STATUS.md).
 
 ## Contents
 
@@ -129,7 +131,10 @@ DeepSpace is **review-driven**. The reviews establish the conceptual, methodolog
 flowchart LR
     A[Review A] --> B[Review B] --> C[Review C] --> D[Review D] --> E[Review E] --> F[Review F]
     F --> P["Protocol v0.2<br/>(not yet published)"]
-    P --> X["Experimental phase<br/>(not yet authorized)"]
+    P --> X["Integrated experimental phase<br/>(not yet authorized)"]
+    V3["v0.3.0 Analytical Requirements<br/>CLOSED 2026-12-02"] -.-> V4
+    V4["v0.4.0 Experimental Investigation<br/>CLOSED 2026-12-03"] -.-> V5
+    V5["v0.5.0 Scientific Extraction<br/>CLOSED 2026-12-03"] -.-> X
 ```
 
 The order describes **procedural dependency**, not the current status of any review. Each review's status is recorded in its own record.
@@ -278,6 +283,9 @@ The project combines two states that should not be conflated:
 | Component | Documented status |
 |---|---|
 | K-3.x experimental record | 43 experiment directories inventoried |
+| v0.3.0 analytical requirements | CLOSED (2026-12-02) |
+| v0.4.0 experimental investigation | CLOSED (2026-12-03), 10 experiments, 5 coverage rows COVERED |
+| v0.5.0 scientific extraction | CLOSED (2026-12-03), 43 evidence entries, 6 findings |
 | Conceptual figures | 12 conceptual figures; no results depicted |
 | Reviews A–F | Status kept in each review's own record |
 | Protocol v0.1 | Specification template, not adopted |
@@ -327,6 +335,9 @@ DeepSpace/
 | [`AUTHORS.md`](AUTHORS.md) | Authorship and contribution record. |
 | Review A–F records | Review-specific research and methodological documentation. |
 | Protocol v0.2 | Intended protocol for the integrated phase (not yet published). |
+| [`docs/v0.4.0/`](docs/v0.4.0/) | Experimental investigation record (10 experiments, coverage tracking, closure). |
+| [`docs/v0.5.0/`](docs/v0.5.0/) | Scientific extraction record (43 evidence entries, 6 findings, 4 contributions). |
+| [`docs/DeepSpace_Research_Roadmap_v1.0.md`](docs/DeepSpace_Research_Roadmap_v1.0.md) | Research trajectory and authorization principle. |
 
 Take the detailed state of any review or artifact from its own record rather than inferring it from this overview.
 
@@ -336,7 +347,7 @@ Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
 **APA**
 
-> Baladi, S. (2026). *DeepSpace: A Resource-Aware Framework for Coupled Visual Navigation and Autonomous Replanning in GPS-Denied Environments* (Version 0.2.0). Zenodo. https://doi.org/10.5281/zenodo.24656840
+> Baladi, S. (2026). *DeepSpace: A Resource-Aware Framework for Coupled Visual Navigation and Autonomous Replanning in GPS-Denied Environments* (Version 0.5.0). Zenodo. https://doi.org/10.5281/zenodo.24656840
 
 **APA (OSF Preregistration)**
 
@@ -351,7 +362,7 @@ Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
   title     = {DeepSpace: A Resource-Aware Framework for Coupled Visual Navigation and Autonomous Replanning in GPS-Denied Environments},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v0.2.0},
+  version   = {v0.5.0},
   doi       = {10.5281/zenodo.24656840},
   url       = {https://doi.org/10.5281/zenodo.24656840}
 }
@@ -395,7 +406,7 @@ Documentation: **CC BY 4.0**. See [`LICENSE`](LICENSE).
 
 <div align="center">
 
-**DeepSpace v0.2.0** — *Resource-aware coupling of visual navigation and autonomous replanning.*
+**DeepSpace v0.5.0** — *Resource-aware coupling of visual navigation and autonomous replanning.*
 
 © 2026 Samir Baladi · Ronin Institute / Rite of Renaissance
 

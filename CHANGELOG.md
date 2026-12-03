@@ -6,6 +6,77 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.5.0] — 2026-12-03
+
+### Added
+
+- `docs/v0.5.0/EVIDENCE_REGISTER.md` — 43 evidence entries across
+  DS-EXP-01, DS-EXP-07, DS-EXP-08, DS-EXP-09, DS-EXP-10, and the
+  Combined record. Entries classified as E1 (direct), E2 (derived),
+  E3 (post-alignment), A (analytical), or O (operational context).
+- `docs/v0.5.0/SCIENTIFIC_EXTRACTION.md` — 6 findings, 4
+  contributions, 6 open questions, 8 non-supported claims.
+- `docs/v0.5.0/CLOSURE_v0.5.0.md` — final closure record.
+- `docs/v0.5.0/RESUMPTION_v0.5.0.md` — resumption record.
+
+### Changed
+
+- v0.5.0 opened, suspended (pending v0.4.0 coverage), resumed
+  after v0.4.0 closure, and closed.
+
+---
+
+## [0.4.0] — 2026-12-03
+
+### Added
+
+- 10 documented experiments: DS-EXP-01, DS-EXP-07, DS-EXP-08,
+  DS-EXP-09, DS-EXP-10, B1, B1.1, B2, B3-R.
+- 13 figures in `docs/v0.4.0/figures/`.
+- `docs/v0.4.0/COVERAGE_GAPS.md` — per-requirement coverage
+  assessment for Roadmap v1.0 §5.2.
+- `docs/v0.4.0/COVERAGE_DECISIONS.md` — per-row decisions
+  (COVER NOW / DEFER / ACCEPT).
+- `docs/v0.4.0/CLOSURE_v0.4.0.md` — interim closure.
+- `docs/v0.4.0/INTERIM_CLOSURE_AND_RESUMPTION.md` — resumption
+  record.
+- `docs/v0.4.0/FINAL_CLOSURE_v0.4.0.md` — final closure.
+- `docs/v0.4.0/DS-EXP-09_Estimator_Comparison_Baseline.md` —
+  external estimator comparison (A2-R2).
+- `docs/v0.4.0/DS-EXP-10_Navigation_Output_Suitability.md` —
+  waypoint-following test (A5-R1..R4).
+
+### Changed
+
+- v0.4.0 first batch closed (interim), recharacterized,
+  resumed, extended with DS-EXP-09 and DS-EXP-10, and finally
+  closed.
+
+### Notes
+
+- Final coverage: 5 COVERED, 7 DEFER, 4 ACCEPT, 1 already complete.
+- All COVER NOW rows executed and documented.
+- Single sequence (`advio-15`) only.
+
+---
+
+## [0.3.0] — 2026-12-02
+
+### Added
+
+- `docs/v0.3.0/` — Analytical requirements documents.
+- A1 (Visual Observation) closed.
+- A1-to-A2 interface readiness: READY with PARTIAL (IR-2).
+- Decision A2-δ recorded.
+
+### Notes
+
+- A2 (State Estimation) remains LOCKED.
+- A3–A5 remain NOT OPENED.
+- No experimental activity authorized by this version.
+
+---
+
 ## [0.2.0] — 2026-12-01
 
 ### Added

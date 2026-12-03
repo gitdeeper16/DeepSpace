@@ -3,17 +3,23 @@ message: "If you use this project, please cite it as below."
 type: software
 title: "DeepSpace: A Resource-Aware Framework for Coupled Visual Navigation and Autonomous Replanning in GPS-Denied Environments"
 abstract: >
-  A proposed experimental framework for uncertainty-aware, resource-aware
-  autonomous mission planning for lunar surface rovers in GPS-denied
-  environments. This is a research proposal; experimental results are pending.
+  A research framework for uncertainty-aware, resource-aware autonomous
+  mission planning for lunar surface rovers in GPS-denied environments.
+  Version 0.5.0 includes the completed experimental investigation
+  (v0.4.0) and scientific extraction (v0.5.0) stages: 10 documented
+  experiments (DS-EXP-01 through DS-EXP-10), a coverage tracking
+  record (COVERAGE_GAPS.md, COVERAGE_DECISIONS.md), and a 43-entry
+  evidence register with extracted findings and contributions.
+  The integrated framework remains in design and review phase;
+  no integrated implementation or simulation is authorized.
 authors:
   - family-names: Baladi
     given-names: Samir
     orcid: "https://orcid.org/0009-0003-8903-0029"
     email: gitdeeper@gmail.com
     affiliation: "Ronin Institute / Rite of Renaissance"
-version: 0.1.0
-date-released: 2026-11-30
+version: 0.5.0
+date-released: 2026-12-03
 license: CC-BY-4.0
 doi: "10.5281/zenodo.24656840"
 keywords:

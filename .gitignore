@@ -1,0 +1,40 @@
+# === Data (large, external) ===
+data/
+*.zip
+*.deb
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# === Temporary / snapshots ===
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+*.swp
+*.orig
+*.rej
+before_*.txt
+after_*.txt
+
+# === Outputs (regenerable) ===
+outputs/
+logs/*.log
+
+# === Local configs ===
+.env
+.env.local
+configs/local/
+
+# === OS ===
+.DS_Store
+Thumbs.db

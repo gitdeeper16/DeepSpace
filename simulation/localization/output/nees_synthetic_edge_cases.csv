@@ -1,0 +1,5 @@
+case,expected,outcome,passed
+singular_matrix,raises,LinAlgError,True
+non_symmetric_matrix,silently accepted by inv (documented limitation),accepted,False
+negative_definite_matrix,inv succeeds but NEES becomes negative -> invalid,inv succeeded,False
+ill_conditioned_1e12,"finite values, numerically sensitive",finite,True

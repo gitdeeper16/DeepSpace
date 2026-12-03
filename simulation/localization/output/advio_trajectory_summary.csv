@@ -1,0 +1,2 @@
+n_samples,duration_s,pos_error_mean_m,pos_error_median_m,pos_error_std_m,pos_error_max_m,pos_error_final_m,ori_error_mean_deg,ori_error_median_deg,ori_error_std_deg,ori_error_max_deg,ori_error_final_deg
+1529,50.924481400000005,2.0720198067361615,2.028236263684905,0.9565759534674648,4.120621092118523,1.4469157031515352,34.05992045681048,30.434038196516248,12.10296063408414,74.36291134590054,30.452404994161178

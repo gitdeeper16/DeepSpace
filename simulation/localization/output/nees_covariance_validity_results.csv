@@ -1,0 +1,10 @@
+case,shape,is_symmetric,max_asymmetry,is_pd_cholesky,is_pd_eigenvalue,min_eig,max_eig,condition_number,cond_warning,nees_computed,nees_mean,nees_min,nees_max,has_negative_nees,has_nonfinite_nees,rejected_reason
+valid_2d,"(2, 2)",True,0.0,True,True,0.008548539099625321,0.023951460900374682,2.8018191905356633,False,True,2.000983675625974,0.0015633155518512928,13.457517630318844,False,False,
+valid_6d,"(6, 6)",True,1.3877787807814457e-17,True,True,0.10000000000000014,1.0000000000000002,10.000000000000009,False,True,6.054854352555783,0.17925435471190246,29.8520324365118,False,False,
+non_symmetric_2d,"(2, 2)",False,0.5,,,,,,,False,,,,,,not symmetric (max asym = 5.000e-01)
+singular_2d,"(2, 2)",True,0.0,False,False,0.0,2.0,,,False,,,,,,"not positive definite (cholesky=False, min_eig=0.000e+00)"
+negative_definite_2d,"(2, 2)",True,0.0,False,False,-1.0,-1.0,,,False,,,,,,"not positive definite (cholesky=False, min_eig=-1.000e+00)"
+near_singular_2d,"(2, 2)",True,0.0,True,True,9.999778782798785e-13,1.999999999999,2000209991397.3228,True,True,11555192625.72113,7.969745768782299,147489300833.16278,False,False,
+ill_conditioned_1e12_2d,"(2, 2)",True,0.0,True,True,9.999799903679375e-13,1.0,1000050076002.9265,True,True,15056815001.571447,17712.30399627182,201705782564.7903,False,False,
+almost_symmetric_below_tol,"(2, 2)",True,1.0000004296850662e-12,True,True,0.008548539099625321,0.023951460900374682,2.801819190665594,False,True,2.000983675625974,0.0015633155518512928,13.457517630318844,False,False,
+almost_symmetric_above_tol,"(2, 2)",False,1.0000000000001327e-06,,,,,,,False,,,,,,not symmetric (max asym = 1.000e-06)
