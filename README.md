@@ -18,7 +18,7 @@
 [![Integrated model](https://img.shields.io/badge/Integrated%20model-not%20authorized-lightgrey)](#authorization-principle)
 
 [**K-3.x Experimental Record**](K3_Experimental_Record.md) ·
-[Website](https://deepspace-v2.netlify.app) ·
+[Website (primary)](https://gitdeeper16.github.io/DeepSpace/) · [Website (backup)](https://deepspace-v2.netlify.app/) ·
 [GitHub](https://github.com/gitdeeper16/DeepSpace) ·
 [Figures](figures/conceptual/) ·
 [Data](data/)
@@ -378,7 +378,8 @@ Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 | Figshare | [10.6084/m9.figshare.35173654](https://doi.org/10.6084/m9.figshare.35173654) |
 | OSF | [10.17605/OSF.IO/6WAQK](https://doi.org/10.17605/OSF.IO/6WAQK) |
 | GitHub | [gitdeeper16/DeepSpace](https://github.com/gitdeeper16/DeepSpace) |
-| Website | [deepspace-v2.netlify.app](https://deepspace-v2.netlify.app) |
+| Website (primary) | [gitdeeper16.github.io/DeepSpace](https://gitdeeper16.github.io/DeepSpace/) |
+| Website (backup) | [deepspace-v2.netlify.app](https://deepspace-v2.netlify.app/) |
 | ORCID (PI) | [0009-0003-8903-0029](https://orcid.org/0009-0003-8903-0029) |
 
 ## Author
